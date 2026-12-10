@@ -1,0 +1,1113 @@
+{
+ "schema": 1,
+ "generated": "2026-12-10",
+ "credits": {
+  "arabic": "Quran text: Tanzil Project (tanzil.net), Creative Commons Attribution 3.0, shown unchanged.",
+  "english": "English: Rowwad Translation Center, via QuranEnc.com, version 1.0.19, shown unchanged."
+ },
+ "days": [
+  {
+   "id": "w01d1",
+   "title": "Patience at the first strike",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 2,
+    "verse": 153,
+    "ref": "Al-Baqara 2:153",
+    "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+    "english": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[67].",
+    "footnotes": "[67] Allah is with them; by guiding and supporting them."
+   },
+   "summary": "When life gets heavy, lean on two things: patience and prayer. You are never carrying it alone.",
+   "cards": [
+    "The Prophet ﷺ once passed a woman who was weeping beside a grave.",
+    "He told her to fear Allah and be patient.",
+    "She did not recognise him, and said: \"Go away, for you have not been afflicted with a calamity like mine.\"",
+    "Later she was told it was the Prophet ﷺ. She went to his house, found no guard at the door, and said: \"I did not recognise you.\"",
+    "He said: \"Patience is at the first stroke of a calamity.\""
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 1283",
+     "url": "https://sunnah.com/bukhari:1283",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "When did something hit you suddenly this week? How did you react in the first minute?",
+   "answers": [
+    "I was patient",
+    "I reacted badly",
+    "Still working on it"
+   ],
+   "action": "Next time something goes wrong today, pause and say \"Inna lillahi wa inna ilayhi raji'un\" before you react.",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w01d2",
+   "title": "Ya'qub's beautiful patience",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 12,
+    "verse": 18,
+    "ref": "Yusuf 12:18",
+    "arabic": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا فَصَبْرٌ جَمِيلٌ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+    "english": "They brought his shirt, stained with false blood[6]. He said, “Nay; rather your souls have enticed you to commit something. But I will bear it with beautiful patience. It is Allah’s help that I seek against what you claim.”",
+    "footnotes": "[6] They had stained Joseph's shirt with the blood of a lamb but had forgotten to tear it; a sure sign of their lying."
+   },
+   "summary": "Beautiful patience is feeling the pain fully, and still turning to Allah for help.",
+   "cards": [
+    "One night, Ya'qub's sons came home to him, crying (12:16).",
+    "They said a wolf had eaten their brother Yusuf, and showed his shirt stained with false blood (12:17–18).",
+    "Ya'qub knew something was wrong. He said: \"I will bear it with beautiful patience. It is Allah's help that I seek against what you claim\" (12:18).",
+    "Years passed. His grief was so deep that his eyes turned white, and still he said: \"I only complain of my anguish and sorrow to Allah\" (12:84–86).",
+    "He sent his sons to search for Yusuf and his brother, and told them: \"do not despair of Allah's mercy\" (12:87)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 12:16–18 and 12:84–87",
+     "url": "https://quran.com/12/16-18",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "What pain are you carrying that you have not yet taken to Allah?",
+   "answers": [
+    "I'll make du'a about it",
+    "I'm not ready yet",
+    "I already have"
+   ],
+   "action": "Make one du'a today, in your own words, about something heavy on your heart.",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w01d3",
+   "title": "Ayyub calls his Lord",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 21,
+    "verse": 83,
+    "ref": "Al-Anbiyaa 21:83",
+    "arabic": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+    "english": "And [remember] Job, when he cried out to his Lord, “I have been struck by adversity[36], and You are the Most Merciful of those who show mercy.”",
+    "footnotes": "[36] i.e., loss of health, wealth, and children."
+   },
+   "summary": "You can tell Allah exactly how much it hurts, and in the same breath remember His mercy.",
+   "cards": [
+    "Prophet Ayyub was tested with the loss of his health, his wealth and his children.",
+    "Through it all, he called out to his Lord: \"I have been struck by adversity, and You are the Most Merciful of those who show mercy\" (21:83).",
+    "Notice what he did not do. He did not complain about Allah. He named his pain, and he named Allah's mercy.",
+    "Allah answered him, relieved his adversity, and restored his family, twice as many, \"as a mercy from Us and as a reminder for Our worshipers\" (21:84).",
+    "Allah describes him: \"We truly found him patient\" (38:44)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 21:83–84 and 38:44",
+     "url": "https://quran.com/21/83-84",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "If you described your hardship to Allah in one honest sentence, what would it be?",
+   "answers": [
+    "I wrote it down",
+    "I said it in du'a",
+    "Skip for today"
+   ],
+   "action": "Say Ayyub's du'a once today: \"Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn.\"",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w01d4",
+   "title": "Something better in its place",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 2,
+    "verse": 156,
+    "ref": "Al-Baqara 2:156",
+    "arabic": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+    "english": "Those when afflicted with a disaster, say, “We belong to Allah, and to Him we will return.”",
+    "footnotes": ""
+   },
+   "summary": "Everything we have belongs to Allah, and we are all on our way back to Him.",
+   "cards": [
+    "The Prophet ﷺ taught that when a calamity strikes, a believer should say what Allah commanded: \"We belong to Allah, and to Him we will return.\"",
+    "Then ask Allah to reward them for the affliction and to give them something better in its place.",
+    "He said that whoever does this, Allah will give them something better.",
+    "When her husband Abu Salamah died, Umm Salamah said the du'a, even though she wondered who could be better than Abu Salamah.",
+    "Later the Prophet ﷺ himself asked to marry her, and she became one of the Mothers of the Believers."
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 918a",
+     "url": "https://sunnah.com/muslim:918a",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "Think of something you lost. Did Allah bring you something you did not expect afterwards?",
+   "answers": [
+    "Yes, I can see it now",
+    "Not yet",
+    "I'm still waiting"
+   ],
+   "action": "Learn the du'a: \"Inna lillāhi wa innā ilayhi rāji'ūn. Allāhumma'jurnī fī muṣībatī wa akhlif lī khayran minhā.\"",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w01d5",
+   "title": "The hardest day",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 94,
+    "verse": 5,
+    "ref": "Ash-Sharh 94:5",
+    "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "english": "For indeed, with hardship comes ease[4],",
+    "footnotes": "[4] In Arabic grammar, if a definite noun is repeated, it is referring to the same thing. However, if an indefinite noun is repeated, it is referring to two different things. So here in this and the coming verse they refer to one hardship (a definite noun) and two eases (an indefinite noun), which manifests Allah's favors upon His servants even in times of hardships."
+   },
+   "summary": "Hardship never comes alone: ease comes with it.",
+   "cards": [
+    "Aisha once asked the Prophet ﷺ whether he had ever faced a day harder than the day of Uhud.",
+    "He said the hardest was the day of Aqabah, when he asked Ibn Abd Yalil for support and was refused.",
+    "He walked away overwhelmed with grief, and only came to himself at Qarn ath-Tha'alib, where a cloud shaded him.",
+    "Jibril told him Allah had heard his people, and had sent the Angel of the Mountains, who offered to crush them between the two mountains of Makkah.",
+    "The Prophet ﷺ refused. He hoped Allah would bring from their descendants people who would worship Allah alone."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3231",
+     "url": "https://sunnah.com/bukhari:3231",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "Is there someone who hurt you that you could still wish good for?",
+   "answers": [
+    "Yes, I can try",
+    "It's too hard right now",
+    "I already have"
+   ],
+   "action": "Make du'a today for someone who wronged you.",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w01d6",
+   "title": "A woman of Paradise",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 39,
+    "verse": 10,
+    "ref": "Az-Zumar 39:10",
+    "arabic": "قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ",
+    "english": "Say[7], “O My slaves who believe, fear your Lord. Those who do good in this world will have a good return, and Allah’s earth is spacious. Those who observe patience will be given their reward without measure.”",
+    "footnotes": "[7] Allah instructed the Prophet (ﷺ) to say on behalf of Him."
+   },
+   "summary": "The reward for patience has no limit.",
+   "cards": [
+    "Ibn Abbas once asked a student: \"Shall I show you a woman of the people of Paradise?\"",
+    "She had come to the Prophet ﷺ because she had seizures, and her body would become uncovered. She asked him to pray for her.",
+    "He gave her a choice: be patient and have Paradise, or he would pray for her to be cured.",
+    "She said she would be patient. She only asked him to pray that she would not become uncovered, and he did.",
+    "Her patience was a choice made with open eyes, and she still asked Allah for help where she needed it."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 5652",
+     "url": "https://sunnah.com/bukhari:5652",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "What is one hardship you could stop fighting and start carrying with patience?",
+   "answers": [
+    "I know which one",
+    "Not sure yet",
+    "Skip for today"
+   ],
+   "action": "Visit, call or message someone who is unwell.",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w01d7",
+   "title": "Good in every affair",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 103,
+    "verse": 3,
+    "ref": "Al-Asr 103:3",
+    "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+    "english": "except those who believe and do righteous deeds, and exhort one another to the truth and exhort one another to patience.",
+    "footnotes": ""
+   },
+   "summary": "We don't build patience alone: we remind each other.",
+   "cards": [
+    "The Prophet ﷺ said the affair of the believer is amazing: all of it is good for them, and this is only for the believer.",
+    "If something good happens, they are grateful, and that is good for them.",
+    "If something hard happens, they are patient, and that is good for them.",
+    "This week you met people of patience: a grieving mother, Ya'qub, Ayyub, Umm Salamah, the Prophet ﷺ on his hardest day, and a woman of Paradise.",
+    "Surah Al-Asr says the people who are not at a loss \"exhort one another to patience.\" Pass one of these stories on."
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 2999",
+     "url": "https://sunnah.com/muslim:2999",
+     "checked": "2026-12-09"
+    }
+   ],
+   "reflect": "Which story from this week stayed with you, and why?",
+   "answers": [
+    "Ya'qub",
+    "Ayyub",
+    "Umm Salamah",
+    "Another one"
+   ],
+   "action": "Share one story from this week with a friend or family member.",
+   "week": 1,
+   "theme": "Patience",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w02d1",
+   "title": "Sulayman and the ant",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 14,
+    "verse": 7,
+    "ref": "Ibrahim 14:7",
+    "arabic": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+    "english": "And [remember] when your Lord declared, ‘If you are grateful, I will surely give you more; but if you are ungrateful, My punishment is severe indeed.’”",
+    "footnotes": ""
+   },
+   "summary": "Gratitude is not only a feeling. Allah promises that it brings more.",
+   "cards": [
+    "Prophet Sulayman was given a kingdom like no other, with armies of people, jinn and birds.",
+    "One day his army marched into a valley of ants. A single ant called out: \"O ants, get into your dwellings, so Solomon and his armies do not crush you unknowingly\" (27:18).",
+    "Sulayman heard the tiny voice and smiled.",
+    "His first words were not about his power. He said: \"My Lord, inspire me to be grateful for Your favor which You have bestowed upon me and my parents\" (27:19).",
+    "The greatest king of his time noticed a small blessing, and turned it straight into thanks."
+   ],
+   "sources": [
+    {
+     "label": "Quran 27:17–19",
+     "url": "https://quran.com/27/17-19",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "What small blessing did you almost miss today?",
+   "answers": [
+    "I noticed one",
+    "I'll look for one",
+    "Skip for today"
+   ],
+   "action": "Say \"Alhamdulillah\" out loud for three specific things before you sleep.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w02d2",
+   "title": "Luqman's advice to his son",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 31,
+    "verse": 12,
+    "ref": "Luqman 31:12",
+    "arabic": "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ",
+    "english": "Indeed, We endowed Luqmān[4] with wisdom, [saying], “Be grateful to Allah.” Whoever is grateful, it is only for his own good; and whoever is ungrateful, then Allah is Self-Sufficient, Praiseworthy.",
+    "footnotes": "[4] It is believed that Luqmān was a righteous and wise man during the time of Prophet David."
+   },
+   "summary": "Wisdom starts with gratitude, and gratitude only ever benefits the one who is grateful.",
+   "cards": [
+    "Allah gave Luqman wisdom, and the first instruction that came with it was: \"Be grateful to Allah\" (31:12).",
+    "Luqman passed that wisdom to his son, starting with the most important thing: never associate partners with Allah (31:13).",
+    "He taught him that even a deed the weight of a mustard seed, hidden in a rock, will be brought forth by Allah (31:16).",
+    "He told him to pray, to call to good and forbid wrong, and to be patient with whatever befalls him (31:17).",
+    "And he told him not to turn his face away from people in contempt, to walk humbly and to lower his voice (31:18–19)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 31:12–19",
+     "url": "https://quran.com/31/12-19",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Which piece of Luqman's advice do you most need this week?",
+   "answers": [
+    "Patience",
+    "Humility",
+    "Small good deeds count"
+   ],
+   "action": "Share one piece of Luqman's advice with a younger person in your family.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w02d3",
+   "title": "A grateful servant",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 2,
+    "verse": 152,
+    "ref": "Al-Baqara 2:152",
+    "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+    "english": "Therefore remember Me; I will remember you[66]. Be grateful to Me, and do not be ungrateful.",
+    "footnotes": "[66] Remember Me (by praying, glorifying, etc), and I will remember you (by remembering you and bestowing countless favors on you). Allah says in a Qudsi Hadith: \"...If he remembers Me in himself, I remember him in Myself; and if he remembers Me in a group, I remember him in a group better than them...\" [Al-Bukhāri and Muslim]"
+   },
+   "summary": "Remember Allah and He remembers you. Thank Him and do not be ungrateful.",
+   "cards": [
+    "The Prophet ﷺ used to stand in prayer at night for so long that the skin of his feet cracked.",
+    "Aisha asked him why he did this, when Allah had already forgiven his past and future sins.",
+    "He answered: \"Shouldn't I love to be a thankful slave?\"",
+    "For him, worship was not only a way to ask for things. It was a way to say thank you.",
+    "When he grew older, he would pray sitting, and stand up to recite before bowing."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 4837",
+     "url": "https://sunnah.com/bukhari:4837",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "If one of your prayers today were only to say thank you, what would you thank Allah for?",
+   "answers": [
+    "My family",
+    "My health",
+    "My faith",
+    "Something else"
+   ],
+   "action": "Pray two extra rak'ahs today with the intention of thanking Allah.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w02d4",
+   "title": "Three men and an angel",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 16,
+    "verse": 18,
+    "ref": "An-Nahl 16:18",
+    "arabic": "وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ",
+    "english": "If you try to count Allah’s favors, you will not be able to enumerate them. Indeed, Allah is All-Forgiving, Most Merciful.",
+    "footnotes": ""
+   },
+   "summary": "We could never count Allah's favours. The test is whether we remember who gave them.",
+   "cards": [
+    "Allah tested three men of the Children of Israel: one with a skin disease, one who was bald, and one who was blind. He sent them an angel.",
+    "The angel cured each of them, and gave the first a pregnant camel, the second a pregnant cow, and the third a pregnant sheep. Each herd grew until it filled a valley.",
+    "Later the angel returned to each of them, looking like a poor, stranded traveller, and asked for help in the name of the One who had given them so much.",
+    "The first two refused, claiming they had inherited their wealth. Each was told that if he was lying, Allah would return him to how he had been.",
+    "The once-blind man said: \"Allah restored my sight. Take whatever you wish.\" The angel told him to keep his wealth: Allah was pleased with him, and displeased with the other two."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3464",
+     "url": "https://sunnah.com/bukhari:3464",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Is there a blessing you have started to think of as something you earned all by yourself?",
+   "answers": [
+    "Yes, I can see one",
+    "Not sure",
+    "Skip for today"
+   ],
+   "action": "Give something today, even small, in thanks for something Allah gave you.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w02d5",
+   "title": "The throne in the blink of an eye",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 27,
+    "verse": 40,
+    "ref": "An-Naml 27:40",
+    "arabic": "قَالَ ٱلَّذِى عِندَهُۥ عِلْمٌ مِّنَ ٱلْكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ فَلَمَّا رَءَاهُ مُسْتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ",
+    "english": "But the one who had some knowledge of the scripture[10] said, “I will bring it to you in the blink of your eye.” When he saw it placed before him, he said, “This is a favor of my Lord, to test me whether I will be grateful or ungrateful. Whoever is grateful, it is only for his own good; and whoever is ungrateful, then my Lord is Self-Sufficient, Most Generous.”",
+    "footnotes": "[10] i.e., A man of righteousness and knowledge of the scripture who also knew Allah's Magnificent Name (Al-’Ism Al-‘Azam), by Which if supplication was made would be answered."
+   },
+   "summary": "Every blessing is also a test: will I be grateful or ungrateful?",
+   "cards": [
+    "Sulayman asked his council: \"which one of you can bring me her throne\", the throne of the Queen of Sheba, before her people came to him (27:38).",
+    "A powerful jinn offered to bring it before Sulayman rose from his seat (27:39).",
+    "But one who had knowledge of the scripture said: \"I will bring it to you in the blink of your eye\" (27:40).",
+    "When Sulayman saw the throne placed before him, he did not boast. He said: \"This is a favor of my Lord, to test me whether I will be grateful or ungrateful\" (27:40).",
+    "\"Whoever is grateful, it is only for his own good\" (27:40)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 27:38–40",
+     "url": "https://quran.com/27/38-40",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "What success in your life could you look at as a test of gratitude?",
+   "answers": [
+    "My work or studies",
+    "My home",
+    "Something else"
+   ],
+   "action": "When something goes well today, say \"Hadha min fadli Rabbi\": this is from the favour of my Lord.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w02d6",
+   "title": "Look at those below you",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 55,
+    "verse": 13,
+    "ref": "Ar-Rahmaan 55:13",
+    "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+    "english": "Then which of the favors of your Lord will you[3] deny?",
+    "footnotes": "[3] i.e., men and jinn."
+   },
+   "summary": "Which of your Lord's favours will you deny?",
+   "cards": [
+    "The Prophet ﷺ gave a simple rule for a grateful heart.",
+    "When you notice someone who has been given more than you, in wealth or in looks, look at someone who has been given less.",
+    "Looking only upwards makes blessings feel small.",
+    "Looking at those with less helps you see how much you have been given.",
+    "Surah Ar-Rahman asks again and again: \"Then which of the favors of your Lord will you deny?\""
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 2963a",
+     "url": "https://sunnah.com/muslim:2963a",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Who do you tend to compare yourself with, and how does it make you feel?",
+   "answers": [
+    "People with more",
+    "People with less",
+    "I try not to compare"
+   ],
+   "action": "Spend five minutes off social media today and list five things you have.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w02d7",
+   "title": "Grateful for our parents",
+   "kind": "Quran teaching",
+   "ayah": {
+    "surah": 46,
+    "verse": 15,
+    "ref": "Al-Ahqaf 46:15",
+    "arabic": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا حَمَلَتْهُ أُمُّهُۥ كُرْهًا وَوَضَعَتْهُ كُرْهًا وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْرًا حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
+    "english": "We have enjoined upon man kindness to his parents. His mother bore him in hardship and gave birth to him in hardship, and his bearing and weaning take thirty months, until when he reaches full maturity and reaches forty years, he says, “My Lord, inspire me to be grateful to Your favors which You blessed me and my parents with, and to do righteous deeds that will make You pleased; and make my offspring righteous. Indeed, I repent to you, and I am one of the Muslims [submitting to You].”",
+    "footnotes": ""
+   },
+   "summary": "Gratitude to Allah includes gratitude for the parents He gave us.",
+   "cards": [
+    "Allah reminds us that a mother carried her child in hardship and gave birth in hardship (46:15).",
+    "In Surah Luqman, Allah joins the two: \"Be grateful to Me and to your parents\" (31:14).",
+    "When a person reaches forty, the Quran gives them a du'a to make: \"My Lord, inspire me to be grateful to Your favors which You blessed me and my parents with\" (46:15).",
+    "This week you met people of gratitude: Sulayman with the ant and the throne, Luqman, the Prophet ﷺ at night, and the man who had been blind.",
+    "Gratitude was never only words for them. It showed in how they used what they were given."
+   ],
+   "sources": [
+    {
+     "label": "Quran 46:15 and 31:14",
+     "url": "https://quran.com/46/15",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "What is one thing your parents did for you that you have never thanked them for?",
+   "answers": [
+    "I know what it is",
+    "I'll think about it",
+    "Skip for today"
+   ],
+   "action": "Call, visit or message a parent today and thank them for something specific. If they have passed away, make du'a for them.",
+   "week": 2,
+   "theme": "Gratitude",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w03d1",
+   "title": "Hajar in the empty valley",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 65,
+    "verse": 3,
+    "ref": "At-Talaaq 65:3",
+    "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+    "english": "and He will provide for him from where he does not expect. Whoever puts his trust in Allah, He is sufficient for him. Indeed, Allah will surely accomplish His purpose, for Allah has set a destiny for everything.",
+    "footnotes": ""
+   },
+   "summary": "Whoever puts their trust in Allah, He is enough for them, often from where they never expected.",
+   "cards": [
+    "Prophet Ibrahim brought Hajar and their baby Isma'il to a dry, empty valley at Makkah, with only a bag of dates and a skin of water.",
+    "As he turned to leave, she asked him again and again why he was leaving them there. He did not answer.",
+    "Then she asked: had Allah commanded this? He said yes. She replied: \"Then He will not neglect us.\"",
+    "When the water ran out, she ran between the hills of Safa and Marwa seven times looking for help. Pilgrims still walk that path today.",
+    "Then the angel Jibril struck the ground and water burst out: the spring of Zamzam. Her trust was followed by effort, and her effort was met by Allah's help."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3364",
+     "url": "https://sunnah.com/bukhari:3364",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Where in your life do you need to trust Allah and still take the next step?",
+   "answers": [
+    "Work or money",
+    "Family",
+    "Health",
+    "Something else"
+   ],
+   "action": "Take one small practical step today on something you have been worrying about, then leave the outcome to Allah.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w03d2",
+   "title": "Ibrahim and the fire",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 21,
+    "verse": 69,
+    "ref": "Al-Anbiyaa 21:69",
+    "arabic": "قُلْنَا يَٰنَارُ كُونِى بَرْدًا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+    "english": "We said, “O fire, be cool and safe for Abraham.”[26]",
+    "footnotes": "[26] It is reported in an authentic Hadīth that Abraham said, while being thrown into the fire, “Allah is sufficient for us and He is the best Protector.”"
+   },
+   "summary": "No fire is hot unless Allah allows it to be.",
+   "cards": [
+    "Ibrahim's people were furious that he had challenged their idols. They said: \"Burn him and avenge your gods if you must do something\" (21:68).",
+    "As he was thrown into the fire, Ibrahim said: \"Hasbunallahu wa ni'mal wakil\": Allah is enough for us, and He is the best guardian.",
+    "Allah said: \"O fire, be cool and safe for Abraham\" (21:69).",
+    "Centuries later, the Prophet ﷺ and his companions were told that a great army had gathered against them. They said the very same words (3:173).",
+    "The words are short enough to say in any moment of fear."
+   ],
+   "sources": [
+    {
+     "label": "Quran 21:68–69",
+     "url": "https://quran.com/21/68-69",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Sahih al-Bukhari 4563",
+     "url": "https://sunnah.com/bukhari:4563",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "What do you find yourself worrying about most often?",
+   "answers": [
+    "The future",
+    "What people think",
+    "My family",
+    "Something else"
+   ],
+   "action": "Learn \"Hasbunallahu wa ni'mal wakil\" by heart and say it the next time you feel afraid.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w03d3",
+   "title": "Two in the cave",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 9,
+    "verse": 40,
+    "ref": "At-Tawba 9:40",
+    "arabic": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+    "english": "If you do not support the Prophet, Allah has already supported him when the disbelievers forced him out; when he was second of the two[38] in the cave – saying to his companion, “Do not grieve; Allah is with us.” Thereupon Allah sent down His tranquility upon him, supported him with soldiers that you did not see[39], and rendered the word of the disbelievers[40] the lowest, whereas the Word of Allah[41] is supreme. And Allah is All-Mighty, All-Wise.",
+    "footnotes": "[38] The second was his companion, Abu Bakr.\n [39] Angels came to the Prophet’s aid in the small cave.\n [40] i.e., their claims and slogans of disbelief.\n [41] i.e., \"La ilaha illa Allah\" (There is no true deity except Allah)."
+   },
+   "summary": "Do not grieve. Allah is with us.",
+   "cards": [
+    "When the Prophet ﷺ left Makkah for Madinah, his enemies hunted for him. He and Abu Bakr hid in a cave on the mountain of Thawr.",
+    "The searchers came so close that Abu Bakr could see their feet at the entrance.",
+    "He whispered that if any of them looked down, they would see them.",
+    "The Prophet ﷺ replied: \"What do you think of two, when Allah is the third of them?\"",
+    "The Quran remembers the moment: \"Do not grieve; Allah is with us\" (9:40). The searchers left, and the two were never found."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3653",
+     "url": "https://sunnah.com/bukhari:3653",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Quran 9:40",
+     "url": "https://quran.com/9/40",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "When did you last feel that Allah was with you in a hard moment?",
+   "answers": [
+    "Recently",
+    "A long time ago",
+    "I'm not sure"
+   ],
+   "action": "Message a friend who is going through something hard and remind them they are not alone.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w03d4",
+   "title": "Musa at the sea",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 26,
+    "verse": 62,
+    "ref": "Ash-Shu'araa 26:62",
+    "arabic": "قَالَ كَلَّآ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
+    "english": "Moses said, “Certainly not! My Lord is with me; He will guide me.”",
+    "footnotes": ""
+   },
+   "summary": "When every way out looks closed, the one who trusts Allah is still guided.",
+   "cards": [
+    "Musa led the Children of Israel out of Egypt at night. By sunrise, Pharaoh's army was behind them and the sea was in front.",
+    "His people panicked: \"We are surely overtaken!\" (26:61).",
+    "Musa did not look at the army or the water. He said: \"Certainly not! My Lord is with me; He will guide me\" (26:62).",
+    "Allah inspired him: \"Strike the sea with your staff,\" and the sea parted, each side like a huge mountain (26:63).",
+    "Musa could not see the way out. He only knew who was with him."
+   ],
+   "sources": [
+    {
+     "label": "Quran 26:52–66",
+     "url": "https://quran.com/26/52-66",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Is there a situation where you can't see the way out yet?",
+   "answers": [
+    "Yes",
+    "Not right now",
+    "Skip for today"
+   ],
+   "action": "Make du'a about that situation in sujood today, in your own words.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w03d5",
+   "title": "A mother lets go",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 28,
+    "verse": 7,
+    "ref": "Al-Qasas 28:7",
+    "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+    "english": "We inspired the mother of Moses, “Suckle him; but when you fear for him, cast him into the river, and do not fear or grieve. We will surely return him to you, and will make him one of the messengers.”",
+    "footnotes": ""
+   },
+   "summary": "Sometimes trust means letting go of what you love most, and Allah returns it.",
+   "cards": [
+    "Pharaoh was killing the baby boys of the Children of Israel. Musa's mother feared for her newborn son.",
+    "Allah inspired her: \"Suckle him; but when you fear for him, cast him into the river, and do not fear or grieve\" (28:7).",
+    "With that promise, she placed her baby in the river. It carried him straight into Pharaoh's own palace.",
+    "Baby Musa refused every nurse they brought. His sister, watching, offered to find a family to care for him, and they took him to his own mother (28:12).",
+    "\"Then We returned him to his mother so that she would be comforted and not grieve, and so that she would know that Allah's promise is true\" (28:13)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 28:7–13",
+     "url": "https://quran.com/28/7-13",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "What are you holding onto so tightly that it is making you anxious?",
+   "answers": [
+    "A plan",
+    "A person",
+    "An outcome",
+    "Something else"
+   ],
+   "action": "Write down one worry, make du'a about it, and then put the paper away.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w03d6",
+   "title": "Provision for Maryam",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 11,
+    "verse": 6,
+    "ref": "Hud 11:6",
+    "arabic": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا كُلٌّ فِى كِتَٰبٍ مُّبِينٍ",
+    "english": "There is no moving creature on earth but upon Allah is its provision. He knows its place of dwelling and its place of rest[4]; everything is [written] in a clear Record.",
+    "footnotes": "[4] Before birth and after death."
+   },
+   "summary": "Every living creature's provision is with Allah, and He knows exactly where you are.",
+   "cards": [
+    "Maryam grew up in the care of Zakariyya. Every time he entered her prayer chamber, he found food with her. He asked where it came from. She said: \"It is from Allah\" (3:37).",
+    "Years later, alone and in the pain of labour, she sat by the trunk of a palm tree and wished she had been forgotten (19:23).",
+    "She was called from beneath her: \"Do not grieve; your Lord has provided a stream beneath you\" (19:24).",
+    "\"Shake the trunk of the palm tree towards yourself; fresh ripe dates will drop upon you\" (19:25).",
+    "Even at her weakest, she was asked to make an effort, to shake the tree, and the provision came."
+   ],
+   "sources": [
+    {
+     "label": "Quran 3:37",
+     "url": "https://quran.com/3/37",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Quran 19:23–26",
+     "url": "https://quran.com/19/23-26",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Where have you seen Allah provide for you in a way you didn't expect?",
+   "answers": [
+    "Money or work",
+    "A person",
+    "Help at the right time",
+    "Something else"
+   ],
+   "action": "Before you eat today, pause and remember who provided it. Say \"Bismillah\" with meaning.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w03d7",
+   "title": "The seventy thousand",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 3,
+    "verse": 159,
+    "ref": "Aal-i-Imraan 3:159",
+    "arabic": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+    "english": "It is by Allah’s mercy that you [O Prophet] became lenient to them[74]. If you had been harsh and hard-hearted, they would have dispersed from you. So pardon them, seek forgiveness for them, and consult them in important matters[75]. But once you have made a decision, put your trust in Allah, for Allah loves those who put their trust in Him.",
+    "footnotes": "[74] In the Battle of Uhud, the Prophet (ﷺ) was made to show leniency to the believers who disobeyed his commands.\n [75] The principle of shūra (consultation) is a cornerstone and one of the greatest traits of the Islamic community."
+   },
+   "summary": "Allah loves those who put their trust in Him.",
+   "cards": [
+    "The Prophet ﷺ described seventy thousand of his nation who will enter Paradise without being taken to account.",
+    "He said they are those who do not believe in bad omens, who do not seek cauterisation or ask others for ruqyah, and who put their trust in their Lord.",
+    "A companion named 'Ukkasha stood up and asked the Prophet ﷺ to pray that he would be one of them. He was told that he was.",
+    "Trust in Allah does not mean doing nothing. The Quran tells the Prophet ﷺ to consult, decide, \"then put your trust in Allah\" (3:159).",
+    "This week you met Hajar, Ibrahim, Abu Bakr, Musa, his mother and Maryam. Each of them acted, and each of them left the result to Allah."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 5705",
+     "url": "https://sunnah.com/bukhari:5705",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Quran 3:159",
+     "url": "https://quran.com/3/159",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Which person from this week inspires you most?",
+   "answers": [
+    "Hajar",
+    "Ibrahim",
+    "Musa or his mother",
+    "Maryam"
+   ],
+   "action": "Before your next big decision, pray two rak'ahs of istikhara.",
+   "week": 3,
+   "theme": "Trust in Allah",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w04d1",
+   "title": "Ka'b tells the truth",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 9,
+    "verse": 119,
+    "ref": "At-Tawba 9:119",
+    "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَكُونُوا۟ مَعَ ٱلصَّٰدِقِينَ",
+    "english": "O you who believe, fear Allah and be with those who are truthful[87].",
+    "footnotes": "[87] The Prophet (ﷺ) said: “...A man speaks the truth and heeds it until he is recorded with Allah as an affirmer of the truth (siddīq)...” [Al-Bukhārī: 6094, Muslim: 2607]"
+   },
+   "summary": "Be with the truthful, even when the truth costs you.",
+   "cards": [
+    "Ka'b ibn Malik stayed behind when the Muslims marched to Tabuk. He had no real excuse. He just kept putting it off until it was too late.",
+    "When the Prophet ﷺ returned, many who had stayed behind made excuses, and he accepted what they said.",
+    "Ka'b could have done the same. Instead he admitted the truth: he had been stronger and better off than ever, and had no excuse.",
+    "For fifty days the Muslims were told not to speak to him. It was the hardest time of his life.",
+    "Then Allah revealed that his repentance was accepted. Ka'b later said that being truthful had saved him, and he promised to speak only the truth for the rest of his life."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 4418",
+     "url": "https://sunnah.com/bukhari:4418",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Quran 9:117–119",
+     "url": "https://quran.com/9/117-119",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Is there something you need to own up to, even if it's uncomfortable?",
+   "answers": [
+    "Yes, something small",
+    "Yes, something big",
+    "Not right now"
+   ],
+   "action": "If you've been putting off an honest conversation, start it today, kindly.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w04d2",
+   "title": "Where truth leads",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 33,
+    "verse": 70,
+    "ref": "Al-Ahzaab 33:70",
+    "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا سَدِيدًا",
+    "english": "O you who believe, fear Allah and say what is right,",
+    "footnotes": ""
+   },
+   "summary": "Fear Allah and say what is right.",
+   "cards": [
+    "The Prophet ﷺ described two roads.",
+    "Truthfulness leads to righteousness, and righteousness leads to Paradise. A person keeps telling the truth until they are recorded with Allah as truthful.",
+    "Lying leads to wrongdoing, and wrongdoing leads to the Fire. A person keeps lying until they are recorded with Allah as a liar.",
+    "Neither road is chosen in one day. It is built one small sentence at a time.",
+    "Even small \"white lies\" are steps on a road."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 6094",
+     "url": "https://sunnah.com/bukhari:6094",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "When are you most tempted to bend the truth?",
+   "answers": [
+    "To avoid trouble",
+    "To look good",
+    "To be polite",
+    "Something else"
+   ],
+   "action": "Go a whole day without a single exaggeration or white lie. Notice when it's hard.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w04d3",
+   "title": "The truth comes to light",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 12,
+    "verse": 51,
+    "ref": "Yusuf 12:51",
+    "arabic": "قَالَ مَا خَطْبُكُنَّ إِذْ رَٰوَدتُّنَّ يُوسُفَ عَن نَّفْسِهِۦ قُلْنَ حَٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ أَنَا۠ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ وَإِنَّهُۥ لَمِنَ ٱلصَّٰدِقِينَ",
+    "english": "The king said, “What happened when you [O women] tried to seduce Joseph?” They said, “Allah forbid; we know nothing bad about him.” The chief minister’s wife said, “Now the truth has come to light. It was I who tried to seduce him, and he is surely the truthful.",
+    "footnotes": ""
+   },
+   "summary": "Truth can be hidden for years, but Allah brings it out.",
+   "cards": [
+    "Prophet Yusuf spent years in prison for something he had not done.",
+    "When the king finally sent for him, Yusuf did not rush out. He asked that the case of the women be looked into first, so his name would be cleared (12:50).",
+    "The king questioned the women. They said: \"Allah forbid; we know nothing bad about him\" (12:51).",
+    "Then the chief minister's wife confessed: \"Now the truth has come to light. It was I who tried to seduce him, and he is surely the truthful\" (12:51).",
+    "Yusuf cared more about being known as honest than about leaving prison one day sooner."
+   ],
+   "sources": [
+    {
+     "label": "Quran 12:50–52",
+     "url": "https://quran.com/12/50-52",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "How do you respond when someone believes something untrue about you?",
+   "answers": [
+    "I get angry",
+    "I stay quiet",
+    "I calmly explain",
+    "I leave it to Allah"
+   ],
+   "action": "If someone has been wrongly blamed for something, speak up for them today.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w04d4",
+   "title": "Shu'ayb and the fair measure",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 11,
+    "verse": 85,
+    "ref": "Hud 11:85",
+    "arabic": "وَيَٰقَوْمِ أَوْفُوا۟ ٱلْمِكْيَالَ وَٱلْمِيزَانَ بِٱلْقِسْطِ وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+    "english": "O my people, give full measure and weight with justice and do not defraud people of their dues, nor go about spreading corruption on earth.",
+    "footnotes": ""
+   },
+   "summary": "Honesty includes how we trade, work and measure.",
+   "cards": [
+    "Allah sent Prophet Shu'ayb to the people of Madyan. They were wealthy traders, but they cheated on weights and measures (11:84).",
+    "He told them: \"O my people, give full measure and weight with justice and do not defraud people of their dues\" (11:85).",
+    "They mocked him, asking whether his prayer told him what they could do with their own money (11:87).",
+    "Shu'ayb answered: \"I only want to put things right to the best of my ability. My success only comes through Allah\" (11:88).",
+    "Cheating is not only about money. It can be a few minutes of work time, a hidden fault in something we sell, or credit we take for others' work."
+   ],
+   "sources": [
+    {
+     "label": "Quran 11:84–88",
+     "url": "https://quran.com/11/84-88",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Is there any area of your work or trade where you cut corners?",
+   "answers": [
+    "Yes, I'll fix it",
+    "I'm not sure",
+    "No"
+   ],
+   "action": "Give full effort and full time at work or study today, as if Allah is watching, because He is.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w04d5",
+   "title": "A thousand dinars across the sea",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 2,
+    "verse": 283,
+    "ref": "Al-Baqara 2:283",
+    "arabic": "وَإِن كُنتُمْ عَلَىٰ سَفَرٍ وَلَمْ تَجِدُوا۟ كَاتِبًا فَرِهَٰنٌ مَّقْبُوضَةٌ فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ وَلَا تَكْتُمُوا۟ ٱلشَّهَٰدَةَ وَمَن يَكْتُمْهَا فَإِنَّهُۥٓ ءَاثِمٌ قَلْبُهُۥ وَٱللَّهُ بِمَا تَعْمَلُونَ عَلِيمٌ",
+    "english": "If you are on a journey and find no scribe, then something should be taken as collateral. But if you trust one another, then the debtor should fulfill his trust, and let him fear Allah, his Lord. Do not conceal the testimony, for anyone who conceals it has a sinful heart, and Allah is All-Knowing of what you do.",
+    "footnotes": ""
+   },
+   "summary": "Fulfil your trust, and let Allah be your witness.",
+   "cards": [
+    "The Prophet ﷺ told of a man from the Children of Israel who asked to borrow a thousand dinars. The lender asked for a witness and a guarantor. He said: \"Allah is enough as a witness, and as a guarantor.\" The lender agreed.",
+    "When the day came to repay, the borrower could not find a ship to cross the sea.",
+    "So he hollowed out a piece of wood, put the thousand dinars and a letter inside, sealed it, and threw it into the sea, asking Allah to deliver it.",
+    "The lender went to the shore hoping for a ship, found the piece of wood, and took it home as firewood. When he split it, he found his money and the letter.",
+    "Later the borrower arrived with another thousand dinars, still worried about his debt. The lender told him Allah had already delivered it."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 2291",
+     "url": "https://sunnah.com/bukhari:2291",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Do you owe anything, money, a favour or a promise, that you've been putting off?",
+   "answers": [
+    "Yes",
+    "Not that I know of",
+    "Skip for today"
+   ],
+   "action": "Repay or arrange to repay one thing you owe, even something small like a borrowed book.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w04d6",
+   "title": "The jar of gold",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 4,
+    "verse": 58,
+    "ref": "An-Nisaa 4:58",
+    "arabic": "إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًا",
+    "english": "Indeed, Allah commands you to return trusts to their owners, and when you judge between people, judge with justice. What an excellent exhortation from Allah to you! Indeed, Allah is All-Hearing, All-Seeing.",
+    "footnotes": ""
+   },
+   "summary": "Allah commands you to return trusts to their owners.",
+   "cards": [
+    "The Prophet ﷺ told of a man who bought a piece of land from another. In it, he found a jar full of gold.",
+    "He went to the seller: \"Take your gold. I bought the land from you, not the gold.\"",
+    "The seller refused: \"I sold you the land and everything in it.\"",
+    "They went to a judge, who asked whether they had children. One had a son and the other a daughter.",
+    "The judge told them to marry the son and daughter to each other, spend the gold on them, and give some in charity. Each man had been trying to give the gold to the other."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3472",
+     "url": "https://sunnah.com/bukhari:3472",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Would you return something valuable that nobody would ever know you had?",
+   "answers": [
+    "I hope so",
+    "It would be hard",
+    "Yes"
+   ],
+   "action": "Return anything you've borrowed and kept too long, or anything found that isn't yours.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w04d7",
+   "title": "Say what you do",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 61,
+    "verse": 2,
+    "ref": "As-Saff 61:2",
+    "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ",
+    "english": "O you who believe, why do you say what you do not do?",
+    "footnotes": ""
+   },
+   "summary": "Why do you say what you do not do?",
+   "cards": [
+    "The Prophet ﷺ named three signs of a hypocrite: when he speaks, he lies; when he promises, he breaks it; and when he is trusted, he betrays the trust.",
+    "Each sign is a gap between words and actions.",
+    "The Quran asks: \"O you who believe, why do you say what you do not do?\" (61:2).",
+    "This week you met Ka'b, Yusuf, Shu'ayb, the honest borrower and the two men with the gold. For each of them, words and actions matched.",
+    "Honesty is not only not lying. It is keeping your word, your promises and your trusts."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 33",
+     "url": "https://sunnah.com/bukhari:33",
+     "checked": "2026-12-10"
+    },
+    {
+     "label": "Quran 61:2–3",
+     "url": "https://quran.com/61/2-3",
+     "checked": "2026-12-10"
+    }
+   ],
+   "reflect": "Is there a promise you've made recently that you haven't kept yet?",
+   "answers": [
+    "Yes, I'll keep it",
+    "I've forgotten some",
+    "No"
+   ],
+   "action": "Keep one promise today, or tell the person honestly why you can't.",
+   "week": 4,
+   "theme": "Honesty",
+   "dayOfWeek": 7
+  }
+ ]
+}
