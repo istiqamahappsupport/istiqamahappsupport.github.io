@@ -5,10 +5,10 @@
 Every story cites its sources (Quran references and hadith numbers, e.g. Sahih al-Bukhari, Sahih Muslim). Quran text is from the Tanzil Project (CC BY 3.0) and the English translation is the Rowwad Translation Center's, via QuranEnc.com, both unchanged. The team checks references against their sources; it does not claim scholarly review.
 
 ## Pages
-- [Stories](https://istiqamahappsupport.github.io/stories/): short sourced stories by theme (patience, gratitude, trust in Allah, honesty)
-- [Ramadan 2027 timetables](https://istiqamahappsupport.github.io/ramadan-2027/): suhoor and iftar times for 25 UK and Irish cities (Moonsighting Committee method; Ramadan expected 2027-02-08 to 2027-03-08, Eid 2027-03-09)
-- [Laylat al-Qadr 2027](https://istiqamahappsupport.github.io/guides/laylat-al-qadr-2027): odd-night dates and the du'a (Tirmidhi 3513)
-- [Ramadan du'as](https://istiqamahappsupport.github.io/guides/ramadan-duas): iftar du'a (Abu Dawud 2357) and Laylat al-Qadr du'a
-- [Support](https://istiqamahappsupport.github.io/support.html) and [Privacy](https://istiqamahappsupport.github.io/privacy.html)
+- [Stories](https://istiqamah.xyz/stories/): short sourced stories by theme (patience, gratitude, trust in Allah, honesty)
+- [Ramadan 2027 timetables](https://istiqamah.xyz/ramadan-2027/): suhoor and iftar times for 25 UK and Irish cities (Moonsighting Committee method; Ramadan expected 2027-02-08 to 2027-03-08, Eid 2027-03-09)
+- [Laylat al-Qadr 2027](https://istiqamah.xyz/guides/laylat-al-qadr-2027): odd-night dates and the du'a (Tirmidhi 3513)
+- [Ramadan du'as](https://istiqamah.xyz/guides/ramadan-duas): iftar du'a (Abu Dawud 2357) and Laylat al-Qadr du'a
+- [Support](https://istiqamah.xyz/support.html) and [Privacy](https://istiqamah.xyz/privacy.html)
 
 Contact: istiqamahappsupport@gmail.com

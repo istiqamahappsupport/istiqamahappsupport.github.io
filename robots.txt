@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /content/
 
-Sitemap: https://istiqamahappsupport.github.io/sitemap.xml
+Sitemap: https://istiqamah.xyz/sitemap.xml
