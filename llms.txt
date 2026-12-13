@@ -9,6 +9,7 @@ Every story cites its sources (Quran references and hadith numbers, e.g. Sahih a
 - [Ramadan 2027 timetables](https://istiqamah.xyz/ramadan-2027/): suhoor and iftar times for 25 UK and Irish cities (Moonsighting Committee method; Ramadan expected 2027-02-08 to 2027-03-08, Eid 2027-03-09)
 - [Laylat al-Qadr 2027](https://istiqamah.xyz/guides/laylat-al-qadr-2027): odd-night dates and the du'a (Tirmidhi 3513)
 - [Ramadan du'as](https://istiqamah.xyz/guides/ramadan-duas): iftar du'a (Abu Dawud 2357) and Laylat al-Qadr du'a
+- [Blog](https://istiqamah.xyz/blog/): 100 practical, sourced guides (Ramadan 2027 UK, prayer times, Islamic dates 2027, daily habits, meanings of du'as and stories)
 - [Support](https://istiqamah.xyz/support.html) and [Privacy](https://istiqamah.xyz/privacy.html)
 
 Contact: istiqamahappsupport@gmail.com
