@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10",
+ "generated": "2026-12-30",
  "credits": {
   "arabic": "Quran text: Tanzil Project (tanzil.net), Creative Commons Attribution 3.0, shown unchanged.",
   "english": "English: Rowwad Translation Center, via QuranEnc.com, version 1.0.19, shown unchanged."
@@ -804,7 +804,7 @@
     "The Prophet ﷺ described seventy thousand of his nation who will enter Paradise without being taken to account.",
     "He said they are those who do not believe in bad omens, who do not seek cauterisation or ask others for ruqyah, and who put their trust in their Lord.",
     "A companion named 'Ukkasha stood up and asked the Prophet ﷺ to pray that he would be one of them. He was told that he was.",
-    "Trust in Allah does not mean doing nothing. The Quran tells the Prophet ﷺ to consult, decide, \"then put your trust in Allah\" (3:159).",
+    "Trust in Allah does not mean doing nothing. The Quran tells the Prophet ﷺ to consult others, and then: \"once you have made a decision, put your trust in Allah\" (3:159).",
     "This week you met Hajar, Ibrahim, Abu Bakr, Musa, his mother and Maryam. Each of them acted, and each of them left the result to Allah."
    ],
    "sources": [
@@ -1107,6 +1107,1121 @@
    "action": "Keep one promise today, or tell the person honestly why you can't.",
    "week": 4,
    "theme": "Honesty",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w05d1",
+   "title": "Water in a shoe",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 99,
+    "verse": 7,
+    "ref": "Az-Zalzala 99:7",
+    "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+    "english": "So whoever does an atom’s weight[4] of good will see it,",
+    "footnotes": "[4] Or a small ant’s weight."
+   },
+   "summary": "No kindness is too small for Allah to see.",
+   "cards": [
+    "The Prophet ﷺ told of a man who was walking and became very thirsty. He found a well, climbed down and drank.",
+    "When he came out, he saw a dog panting. It was so thirsty that it was eating the damp earth.",
+    "He went back down, filled his shoe with water, held it in his teeth, climbed up and gave the dog a drink.",
+    "Allah thanked him for it, and forgave him.",
+    "The people asked whether there is a reward for helping animals too. The Prophet ﷺ said there is a reward for helping any living creature."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 2363",
+     "url": "https://sunnah.com/bukhari:2363",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Who, or what, is easy to walk past without noticing they need help?",
+   "answers": [
+    "Someone near me",
+    "A stranger",
+    "An animal",
+    "I'll look today"
+   ],
+   "action": "Do one small kindness for a living thing today: feed a bird, water a plant, or help someone without being asked.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w05d2",
+   "title": "A crying child",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 9,
+    "verse": 128,
+    "ref": "At-Tawba 9:128",
+    "arabic": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+    "english": "There has come to you a Messenger from among yourselves; he is grieved by your suffering, and is concerned for you, and is gracious and merciful towards the believers[93].",
+    "footnotes": "[93] The Messenger (ﷺ) was keen on guiding people and teaching them all that is good, particularly the believers."
+   },
+   "summary": "The Prophet ﷺ felt other people's worries as if they were his own.",
+   "cards": [
+    "The Prophet ﷺ would sometimes begin the prayer meaning to make it long.",
+    "Then, from the rows behind him, he would hear a child start to cry.",
+    "He knew how much that crying would trouble the child's mother, so he made the prayer shorter.",
+    "He didn't ask her to stay at home, and he didn't make her feel guilty. He quietly made it easier for her.",
+    "That is mercy: noticing what someone is carrying, and making it lighter without a fuss."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 709",
+     "url": "https://sunnah.com/bukhari:709",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Whose day could you quietly make easier?",
+   "answers": [
+    "My parents",
+    "My husband or wife",
+    "A friend",
+    "Someone at work"
+   ],
+   "action": "Notice one person who is struggling today, and take one small thing off their hands.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w05d3",
+   "title": "Make it easy",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 41,
+    "verse": 34,
+    "ref": "Fussilat 41:34",
+    "arabic": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
+    "english": "Good and evil are not equal. Repel evil with what is good; the one whom you have enmity with will become as if he were a close friend.",
+    "footnotes": ""
+   },
+   "summary": "Answer a mistake with gentleness, and hearts can change.",
+   "cards": [
+    "A Bedouin man once came into the Prophet's ﷺ mosque and urinated there.",
+    "The people were shocked, and grabbed him.",
+    "The Prophet ﷺ told them to leave him alone, and to pour a bucket of water over the place.",
+    "Then he told them they had been sent to make things easy, not to make them difficult.",
+    "The mess took one bucket of water to fix. Harsh words can take much longer."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 220",
+     "url": "https://sunnah.com/bukhari:220",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "When someone makes a mistake, what do you usually do first?",
+   "answers": [
+    "Get annoyed",
+    "Correct them",
+    "Stay quiet",
+    "Help them fix it"
+   ],
+   "action": "If someone gets something wrong today, help first and correct gently after.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w05d4",
+   "title": "Ten children",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 21,
+    "verse": 107,
+    "ref": "Al-Anbiyaa 21:107",
+    "arabic": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةً لِّلْعَٰلَمِينَ",
+    "english": "We have not sent you [O Prophet] except as a mercy to the worlds.",
+    "footnotes": ""
+   },
+   "summary": "Showing love is not weakness. It is part of our deen.",
+   "cards": [
+    "The Prophet ﷺ kissed his grandson, Al-Hasan, while a man named Al-Aqra' was sitting beside him.",
+    "Al-Aqra' said: \"I have ten children and I have never kissed any one of them.\"",
+    "The Prophet ﷺ looked at him.",
+    "He said that whoever is not merciful to others will not be treated with mercy.",
+    "Love that is only felt can be missed. Love that is shown is remembered for a lifetime."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 5997",
+     "url": "https://sunnah.com/bukhari:5997",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Do the people you love know it, or do you assume they do?",
+   "answers": [
+    "I show it often",
+    "I assume they know",
+    "I find it hard to show"
+   ],
+   "action": "Tell someone in your family that you love them today, or give them a hug.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w05d5",
+   "title": "Musa at the well",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 28,
+    "verse": 24,
+    "ref": "Al-Qasas 28:24",
+    "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+    "english": "So he watered [their flocks] for them, then he turned to the shade and said, “My Lord, I am desperately in need of whatever good You may send down to me[11].”",
+    "footnotes": "[11] Moses left Egypt having nothing until he arrived in Midian. As soon as he sought Allah's help, Allah gave him a wife, a livelihood, and a home."
+   },
+   "summary": "Help others even when you need help yourself.",
+   "cards": [
+    "Musa had fled Egypt alone. He arrived at the well of Midian with nothing (28:22–23).",
+    "He saw a crowd watering their flocks, and two women holding theirs back. He asked: \"What is the matter with you?\" (28:23). They were waiting for the men to finish, because their father was very old.",
+    "He was tired and a stranger there. He watered their animals for them, and asked for nothing.",
+    "Then he went to the shade and said: \"My Lord, I am desperately in need of whatever good You may send down to me\" (28:24).",
+    "Soon one of the women came back with an invitation from her father. Musa found safety, work and a family (28:25–28)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 28:22–28",
+     "url": "https://quran.com/28/22-28",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What do you need most right now? Have you asked Allah for it?",
+   "answers": [
+    "Yes, often",
+    "Not really",
+    "I'll ask today"
+   ],
+   "action": "Say Musa's words to Allah today: \"My Lord, I am in need of whatever good You send me.\" Then help one person.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w05d6",
+   "title": "A branch on the path",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 7,
+    "verse": 56,
+    "ref": "Al-A'raaf 7:56",
+    "arabic": "وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا وَٱدْعُوهُ خَوْفًا وَطَمَعًا إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ",
+    "english": "Do not spread corruption on earth after it has been set aright, but call upon Him with fear and hope[20]. Indeed, the mercy of Allah is close to those who do good.",
+    "footnotes": "[20] i.e., not to be too sure of oneself while supplicating, gloating over good deeds, or despairing of His Mercy."
+   },
+   "summary": "A good deed doesn't have to be seen, or take more than a moment.",
+   "cards": [
+    "The Prophet ﷺ told of a man who was walking along a path.",
+    "He found a thorny branch lying in the way.",
+    "He moved it aside, so it wouldn't hurt anyone who came after him.",
+    "Allah was pleased with what he did, and forgave him.",
+    "Nobody may ever have known what he did for them. Allah knew."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 652",
+     "url": "https://sunnah.com/bukhari:652",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What small thing do people walk around, waiting for someone else to fix it?",
+   "answers": [
+    "At home",
+    "At work",
+    "On my street",
+    "In my family"
+   ],
+   "action": "Remove one thing that could hurt or annoy others: a glass on the floor, rubbish on the path, a harsh comment online.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w05d7",
+   "title": "One part in a hundred",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 7,
+    "verse": 156,
+    "ref": "Al-A'raaf 7:156",
+    "arabic": "وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+    "english": "Ordain for us good in this life and in the Hereafter, for We have turned to You in repentance.” Allah said, “As for my punishment, I will afflict with it whom I will[56], but My mercy encompasses everything; I will ordain it for those who fear Me, and give zakah, and those who believe in Our verses[57],",
+    "footnotes": "[56] Among those who deserve punishment.\n [57] Three conditions are necessary for earning Allah’s Mercy: 1. Being Mindful of Him. 2. Giving out zakah. 3. Believing in Allah’s verses and signs."
+   },
+   "summary": "All the love you have ever seen is only a small part of the mercy Allah made.",
+   "cards": [
+    "The Prophet ﷺ said that Allah divided mercy into one hundred parts. He kept ninety-nine with Himself, and sent one part down to earth.",
+    "From that one part, all of creation shows mercy to one another. Even a mare lifts her hoof so she won't step on her foal.",
+    "Think of every mother, every kind stranger, every friend who stayed. All of it comes from one part.",
+    "This week you met people of mercy: the man at the well, the Prophet ﷺ with a mother, a stranger and a grandchild, Musa, and the man on the path.",
+    "None of them did anything big. They noticed, and they were gentle."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 6000",
+     "url": "https://sunnah.com/bukhari:6000",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 7:156",
+     "url": "https://quran.com/7/156",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Which story from this week stayed with you most?",
+   "answers": [
+    "Water in a shoe",
+    "A crying child",
+    "Musa at the well",
+    "Another one"
+   ],
+   "action": "Think of a time Allah was gentle with you, and say Alhamdulillah for it.",
+   "week": 5,
+   "theme": "Mercy",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w06d1",
+   "title": "Adam turns back",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 7,
+    "verse": 23,
+    "ref": "Al-A'raaf 7:23",
+    "arabic": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
+    "english": "They said, “Our Lord, we have wronged ourselves; if You do not forgive us and have mercy upon us, we will surely be among the losers.”",
+    "footnotes": ""
+   },
+   "summary": "A slip is not the end. Turning back to Allah is what matters.",
+   "cards": [
+    "Allah told Adam and his wife to live in Paradise and eat from wherever they wished, but not to go near one tree (7:19).",
+    "Satan whispered to them, and swore: \"I am indeed your sincere adviser\" (7:21). They were deceived, and they ate.",
+    "They didn't blame each other, and they didn't make excuses.",
+    "They said: \"Our Lord, we have wronged ourselves; if You do not forgive us and have mercy upon us, we will surely be among the losers\" (7:23).",
+    "Allah accepted Adam's repentance (2:37). These words are still a du'a for us today."
+   ],
+   "sources": [
+    {
+     "label": "Quran 7:19–23",
+     "url": "https://quran.com/7/19-23",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 2:37",
+     "url": "https://quran.com/2/37",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "When you make a mistake, what is hardest?",
+   "answers": [
+    "Admitting it",
+    "Forgiving myself",
+    "Not repeating it"
+   ],
+   "action": "Think of one mistake and make the du'a of Adam for it, in your own language if that's easier.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w06d2",
+   "title": "The man who killed ninety-nine",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 39,
+    "verse": 53,
+    "ref": "Az-Zumar 39:53",
+    "arabic": "قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+    "english": "Say [Allah says], “O My slaves who have transgressed against themselves, do not despair of Allah’s mercy, for indeed Allah forgives all sins[15]. He is indeed the All-Forgiving, the Most Merciful.",
+    "footnotes": "[15] It is for those who repent and correct themselves, no matter how big the sins are. The only unforgivable sin in Islam is dying in disbelief in Allah or associating others with Him. See 4:48. The Prophet (ﷺ) reports that Allah Almighty says, \"O children of Adam! As long as you call upon Me, putting your hope in Me, I will forgive you for what you have done, and I will not mind. O children of Adam! If your sins were to reach the clouds of the sky and then you sought My forgiveness, I would forgive you. O children of Adam! If you were to come to Me with sins filling the whole world and then you came to Me without associating partners with Me, I would certainly match your sins with forgiveness.\" [At-Tirmidhi]"
+   },
+   "summary": "No one is too far gone to turn back to Allah.",
+   "cards": [
+    "The Prophet ﷺ told of a man who had killed ninety-nine people, and wanted to know if he could still repent. A monk told him no, so he killed him too.",
+    "He was still looking for a way back. He asked a scholar, who said: yes, what could stand between you and repentance?",
+    "The scholar told him to leave his land, which was a bad place for him, and to go and live among people who worshipped Allah. He set out.",
+    "He died on the way. The angels of mercy and the angels of punishment disagreed over him, so the distance was measured.",
+    "He was closer to the land he was heading for, and the angels of mercy took him. He never arrived, but he had turned around."
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 2766a",
+     "url": "https://sunnah.com/muslim:2766a",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Is there a place, a habit or a group you need to walk away from?",
+   "answers": [
+    "Yes, I know what it is",
+    "Maybe",
+    "Not right now"
+   ],
+   "action": "Take one real step away from something that pulls you down: mute it, delete it, or change your route.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w06d3",
+   "title": "No blame today",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 12,
+    "verse": 92,
+    "ref": "Yusuf 12:92",
+    "arabic": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ يَغْفِرُ ٱللَّهُ لَكُمْ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+    "english": "He said, “There is no blame on you today. May Allah forgive you, for He is the Most Merciful of those who show mercy.",
+    "footnotes": ""
+   },
+   "summary": "You can be hurt, have the power to get even, and still choose to forgive.",
+   "cards": [
+    "Yusuf's brothers had thrown him into a well when he was a boy. Years later they stood in front of him, hungry and asking for help, without knowing who he was (12:88).",
+    "He asked if they knew what they had done to Yusuf. They said: \"Are you really Joseph?\" (12:90).",
+    "They admitted it: \"By Allah, Allah has favored you over us, and we have surely been sinful\" (12:91).",
+    "He had every reason to be angry, and the power to punish them. He said: \"There is no blame on you today. May Allah forgive you\" (12:92).",
+    "He didn't say it had not hurt. He chose not to make them carry it."
+   ],
+   "sources": [
+    {
+     "label": "Quran 12:88–92",
+     "url": "https://quran.com/12/88-92",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 12:15",
+     "url": "https://quran.com/12/15",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Is there someone you are still carrying anger for?",
+   "answers": [
+    "Yes, and it's heavy",
+    "Yes, but it's fading",
+    "No, alhamdulillah"
+   ],
+   "action": "Make du'a for someone who hurt you. You don't have to tell them, and it doesn't mean what they did was fine.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w06d4",
+   "title": "A mother and her child",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 4,
+    "verse": 110,
+    "ref": "An-Nisaa 4:110",
+    "arabic": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا",
+    "english": "Whoever commits evil or wrongs himself, then seeks Allah’s forgiveness will find Allah All-Forgiving, Most Merciful.",
+    "footnotes": ""
+   },
+   "summary": "Allah is more merciful to you than your own mother.",
+   "cards": [
+    "After a battle, some captives were brought to the Prophet ﷺ. One of them was a woman searching for her child.",
+    "Whenever she found a child, she held it close and fed it.",
+    "The Prophet ﷺ asked his companions whether they thought this woman could ever throw her child into a fire.",
+    "They said no, not if she was able to stop it.",
+    "He told them: Allah is more merciful to His slaves than this woman is to her child."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 5999",
+     "url": "https://sunnah.com/bukhari:5999",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "When you think of Allah, what do you feel first?",
+   "answers": [
+    "Love",
+    "Fear",
+    "Hope",
+    "Distance"
+   ],
+   "action": "Ask Allah for forgiveness today the way a child runs to its mother: without a speech, just go.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w06d5",
+   "title": "The lost camel",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 3,
+    "verse": 135,
+    "ref": "Aal-i-Imraan 3:135",
+    "arabic": "وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ",
+    "english": "And those who, when they commit a shameful act or wrong themselves, remember Allah and seek forgiveness for their sins[60] – who can forgive sins except Allah? – and they do not persist in what they did knowingly.",
+    "footnotes": "[60] Abu Bakr (رضي الله عنه) reported that the Prophet (ﷺ) said: “There is no Muslim who commits a sin, then performs ablution, prays two rak‘ahs and asks Allah for forgiveness without Allah forgiving him”. [Abū Dāwūd: 1521, al-Tirmidhī: 406, Ibn Mājah: 1395]"
+   },
+   "summary": "Allah is more pleased when you come back than you can imagine.",
+   "cards": [
+    "The Prophet ﷺ described a man travelling through an empty desert. His camel ran away, with all his food and water on it.",
+    "He searched until he gave up. He lay down in the shade of a tree, with no hope left.",
+    "Then he looked, and the camel was standing right beside him.",
+    "He was so happy that his words came out the wrong way round, and he mixed up who was the Lord and who was the servant.",
+    "The Prophet ﷺ said Allah is more pleased with the repentance of His servant than that man was with finding his camel."
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 2747a",
+     "url": "https://sunnah.com/muslim:2747a",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Did you know Allah is pleased when you turn back to Him?",
+   "answers": [
+    "Yes, it gives me hope",
+    "I'd forgotten",
+    "It's hard to believe"
+   ],
+   "action": "Say Astaghfirullah slowly today, and mean it. Think of it as coming home, not as being told off.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w06d6",
+   "title": "Abu Bakr changes his mind",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 24,
+    "verse": 22,
+    "ref": "An-Noor 24:22",
+    "arabic": "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَٰكِينَ وَٱلْمُهَٰجِرِينَ فِى سَبِيلِ ٱللَّهِ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+    "english": "The people of virtue and affluence among you should not swear to withhold their aid from their relatives, the needy and the emigrants in the cause of Allah. Let them pardon and overlook. Do you not like to be forgiven by Allah? For Allah is All-Forgiving, Most Merciful[13].",
+    "footnotes": "[13] Abu Bakr As-Siddīq, ‘Ā’ishah’s father, swore to stop his financial help to his poor cousin, Mistah ibn Athāthah, for he took part in the rumors against ‘Ā’ishah. When this verse was revealed, Abu Bakr resumed his assistance to him."
+   },
+   "summary": "If you hope Allah will forgive you, forgive others.",
+   "cards": [
+    "Abu Bakr used to support his poor cousin, Mistah, with money.",
+    "Then Mistah took part in spreading false rumours about Aisha, Abu Bakr's own daughter.",
+    "Abu Bakr was so hurt that he swore to stop helping him.",
+    "Allah revealed: \"Let them pardon and overlook. Do you not like to be forgiven by Allah?\" (24:22).",
+    "Abu Bakr went back to supporting Mistah. The hurt was real. His hope for Allah's forgiveness was bigger."
+   ],
+   "sources": [
+    {
+     "label": "Quran 24:22",
+     "url": "https://quran.com/24/22",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Rowwad translation note on 24:22 (QuranEnc)",
+     "url": "https://quranenc.com/en/browse/english_rwwad/24",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What makes it hard to be kind to someone who hurt you?",
+   "answers": [
+    "It feels unfair",
+    "They never said sorry",
+    "I'm afraid it happens again"
+   ],
+   "action": "Do one kind thing for someone you've been cold towards, even if it's only a message.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w06d7",
+   "title": "The best way to ask",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 71,
+    "verse": 10,
+    "ref": "Nooh 71:10",
+    "arabic": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا",
+    "english": "I said, ‘Seek forgiveness from your Lord. Indeed, He is Most Forgiving.",
+    "footnotes": ""
+   },
+   "summary": "Asking for forgiveness begins with remembering who you're asking.",
+   "cards": [
+    "The Prophet ﷺ taught one du'a as the best way to ask Allah for forgiveness.",
+    "It begins with who Allah is: You are my Lord, none has the right to be worshipped except You. You created me, and I am Your servant.",
+    "Then honesty: I keep my promise to You as much as I can. I admit Your blessings on me, and I admit my sins.",
+    "Then the request: forgive me, for none forgives sins except You. He taught it for the day and for the night.",
+    "This week you met people who turned back: Adam, the man on the road, Yusuf's brothers and Abu Bakr. The door was open for each of them."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 6306",
+     "url": "https://sunnah.com/bukhari:6306",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Which part is hardest for you to say honestly?",
+   "answers": [
+    "I admit my sins",
+    "I admit Your blessings",
+    "I keep my promise"
+   ],
+   "action": "Open the source and read the full du'a once this evening. Many people learn it one line at a time.",
+   "week": 6,
+   "theme": "Forgiveness",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w07d1",
+   "title": "Yunus in the dark",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 21,
+    "verse": 87,
+    "ref": "Al-Anbiyaa 21:87",
+    "arabic": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+    "english": "And [remember] the Man of the Whale [i.e., Jonah] when he departed in anger[38], thinking that We would not take him to task. Then he cried out in the depths of darkness[39], “None has the right to be worshiped except You. Glory be to You! I have certainly done wrong”.",
+    "footnotes": "[38] Due to the disbelief of his people.\n [39] The darkness of the night, the sea, and the whale's belly."
+   },
+   "summary": "There is no place so dark that Allah cannot hear you.",
+   "cards": [
+    "Prophet Yunus left his people in anger, and boarded a fully laden ship (21:87, 37:140).",
+    "They cast lots to decide who had to leave the ship, and he lost. A whale swallowed him (37:141–142).",
+    "In the darkness of the night, the sea and the whale, he called out: \"None has the right to be worshiped except You. Glory be to You! I have certainly done wrong\" (21:87).",
+    "Allah says: \"So We answered his prayer and rescued him from distress. This is how We rescue the believers\" (21:88).",
+    "He was cast ashore, unwell but alive, and then sent to a hundred thousand people or more, and they believed (37:145–148)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 21:87–88",
+     "url": "https://quran.com/21/87-88",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 37:139–148",
+     "url": "https://quran.com/37/139-148",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What feels dark or closed in for you at the moment?",
+   "answers": [
+    "Something at home",
+    "Work or money",
+    "My own heart",
+    "Nothing, alhamdulillah"
+   ],
+   "action": "When you feel stuck today, say the du'a of Yunus: La ilaha illa anta, subhanaka inni kuntu minaz-zalimin.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w07d2",
+   "title": "A quiet call",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 19,
+    "verse": 4,
+    "ref": "Maryam 19:4",
+    "arabic": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
+    "english": "He said, “My Lord, my bones have grown feeble, and gray hair has spread across my head,[2] yet never have I been disappointed in my prayer to You, my Lord.",
+    "footnotes": "[2] Lit., \"ignited.\" The spread of white hair across the head is likened to igniting of fire in the bush."
+   },
+   "summary": "You are never too late to ask, and never too old to hope.",
+   "cards": [
+    "Prophet Zakariyya was very old, and his wife could not have children. He longed for a child who would carry on the prophets' message.",
+    "He called on Allah in private (19:3).",
+    "He said: \"never have I been disappointed in my prayer to You, my Lord\" (19:4).",
+    "Then came the good news of a son named Yahya (John). Zakariyya asked how it could be, and was told: \"It is easy for Me\" (19:9).",
+    "He looked at his weak bones and white hair, and he still asked. What looks impossible to us is easy for Allah."
+   ],
+   "sources": [
+    {
+     "label": "Quran 19:2–9",
+     "url": "https://quran.com/19/2-9",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Is there something you stopped asking for?",
+   "answers": [
+    "Yes",
+    "I still ask sometimes",
+    "No, I keep asking"
+   ],
+   "action": "Ask Allah again for one thing you had given up asking for. Do it quietly, on your own.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w07d3",
+   "title": "The rock and the cave",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 5,
+    "verse": 35,
+    "ref": "Al-Maaida 5:35",
+    "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَٱبْتَغُوٓا۟ إِلَيْهِ ٱلْوَسِيلَةَ وَجَٰهِدُوا۟ فِى سَبِيلِهِۦ لَعَلَّكُمْ تُفْلِحُونَ",
+    "english": "O you who believe, fear Allah and seek the means of nearness to Him[33], and struggle in His way, so that you may succeed.",
+    "footnotes": "[33] By doing what pleases Allah Almighty."
+   },
+   "summary": "What you do sincerely, when no one is looking, is never lost.",
+   "cards": [
+    "The Prophet ﷺ told of three men who took shelter in a cave. A huge rock rolled down and blocked the way out. They decided to ask Allah by the best thing each had done for His sake.",
+    "The first had stood all night holding milk for his old parents, because he didn't want to wake them. The rock moved a little.",
+    "The second had walked away from a sin with a woman he loved, when she reminded him to fear Allah. The rock moved again.",
+    "The third had kept a worker's unpaid wages, invested them, and handed him everything they had grown into. The rock moved away completely.",
+    "None of them had done it to be seen. On the hardest day of their lives, that was what they had to bring."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 2215",
+     "url": "https://sunnah.com/bukhari:2215",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Is there a good deed only you and Allah know about?",
+   "answers": [
+    "Yes",
+    "I can't think of one",
+    "I'd like one"
+   ],
+   "action": "Do one good thing today and tell no one about it.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w07d4",
+   "title": "Before the hard conversation",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 20,
+    "verse": 25,
+    "ref": "Taa-Haa 20:25",
+    "arabic": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+    "english": "He said, “My Lord, reassure my heart for me,",
+    "footnotes": ""
+   },
+   "summary": "Before a hard task, ask Allah to open your heart first.",
+   "cards": [
+    "Allah told Musa to go to Pharaoh, the most powerful man in the land.",
+    "Musa was worried about how he would speak. He asked: \"My Lord, reassure my heart for me, and ease my task for me\" (20:25–26).",
+    "He asked for his words to be clear, so people would understand him (20:27–28).",
+    "He also asked for help from his family: \"Aaron, my brother. Increase my strength through him\" (20:30–31).",
+    "Allah said: \"You are granted your request, O Moses\" (20:36). Even a prophet asked for calm, for clear words, and for someone beside him."
+   ],
+   "sources": [
+    {
+     "label": "Quran 20:25–36",
+     "url": "https://quran.com/20/25-36",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What conversation or task are you nervous about?",
+   "answers": [
+    "At work or school",
+    "With family",
+    "With myself",
+    "None right now"
+   ],
+   "action": "Before your next difficult call, exam or talk, say: Rabbi shrah li sadri, wa yassir li amri.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w07d5",
+   "title": "He is near",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 2,
+    "verse": 186,
+    "ref": "Al-Baqara 2:186",
+    "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+    "english": "When My slaves ask you concerning Me, I am indeed near[83]. I respond to the call of the supplicant when he calls upon Me; so they should respond to Me and believe in Me, so that they may be guided.",
+    "footnotes": "[83] Allah’s nearness means that one does not need to raise his voice or to ask for intercession in order that his prayers be answered."
+   },
+   "summary": "You don't have to shout. Allah is already close.",
+   "cards": [
+    "The companions were travelling with the Prophet ﷺ. Each time they climbed to high ground, they praised Allah, and their voices grew loud.",
+    "He told them to be gentle with themselves.",
+    "He said they were not calling on someone deaf or absent.",
+    "The One they were calling was with them, All-Hearing and near.",
+    "You don't need the perfect words, a special place or a loud voice. A whisper on the bus is heard."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 2992",
+     "url": "https://sunnah.com/bukhari:2992",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "When do you talk to Allah most easily?",
+   "answers": [
+    "In sujud",
+    "At night",
+    "While walking",
+    "I find it hard"
+   ],
+   "action": "Talk to Allah for one minute today in your own words, in your own language.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w07d6",
+   "title": "Before dawn",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 51,
+    "verse": 18,
+    "ref": "Adh-Dhaariyat 51:18",
+    "arabic": "وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ",
+    "english": "and before dawn they would seek forgiveness[5],",
+    "footnotes": "[5] Supererogatory prayers and supplications are recommended before dawn."
+   },
+   "summary": "There is a quiet time in the night when Allah asks who is calling Him.",
+   "cards": [
+    "The Prophet ﷺ spoke about the last third of the night, when most people are asleep.",
+    "He said that our Lord descends every night to the lowest heaven at that time.",
+    "He asks who is calling on Him, so that He may answer. He asks who wants something from Him, so that He may give it.",
+    "He asks who is seeking His forgiveness, so that He may forgive.",
+    "It doesn't have to be long. Waking ten minutes before Fajr is a beginning."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 1145",
+     "url": "https://sunnah.com/bukhari:1145",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What would you ask for, if you knew it was being heard right now?",
+   "answers": [
+    "Forgiveness",
+    "Guidance",
+    "Help for someone",
+    "Something else"
+   ],
+   "action": "Set your alarm ten minutes earlier than usual tomorrow, and use that time for du'a.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w07d7",
+   "title": "Don't stop knocking",
+   "kind": "The Prophet's teaching",
+   "ayah": {
+    "surah": 40,
+    "verse": 60,
+    "ref": "Al-Ghaafir 40:60",
+    "arabic": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+    "english": "Your Lord says, “Call upon Me; I will respond to you. Those who are too proud to worship Me will enter Hell, utterly debased.”",
+    "footnotes": ""
+   },
+   "summary": "Keep asking. Don't decide for yourself that the answer is no.",
+   "cards": [
+    "The Prophet ﷺ said that a person's du'a is answered as long as they don't become impatient.",
+    "Impatient means saying: I asked, and I wasn't answered, and then giving up.",
+    "Zakariyya asked into old age. Yunus asked from inside a whale. Musa asked before the hardest task of his life.",
+    "This week you met people who asked: some alone, some afraid, some with nothing left. Not one of them was ignored.",
+    "Perhaps the answer you're waiting for is already on its way."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 6340",
+     "url": "https://sunnah.com/bukhari:6340",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What helps you keep asking when nothing seems to change?",
+   "answers": [
+    "Remembering past answers",
+    "Friends and family",
+    "The Quran",
+    "I struggle with this"
+   ],
+   "action": "Write down one du'a in your note today. Come back to it in a month.",
+   "week": 7,
+   "theme": "Du'a",
+   "dayOfWeek": 7
+  },
+  {
+   "id": "w08d1",
+   "title": "They put out the lamp",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 59,
+    "verse": 9,
+    "ref": "Al-Hashr 59:9",
+    "arabic": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةً مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+    "english": "As for those who were settled in the city [of Madinah][10] and embraced Islam before them, they love those who migrated to them and find no covetous desire in their hearts for what they were given. Rather they give them preference over themselves even though they may be in dire need. Whoever is protected from the covetousness of their souls, it is they who are successful.",
+    "footnotes": "[10] Referring to the dwellers of Madinah, Ansār (the Helpers) who helped the believers and the Islamic cause since the inception of the Prophet’s mission."
+   },
+   "summary": "The best giving is often from what you need yourself.",
+   "cards": [
+    "A hungry man came to the Prophet ﷺ. In his own homes there was nothing but water, so he asked who would host the guest. A man from the Ansar said: I will.",
+    "At home, his wife said they had only enough food for the children.",
+    "They put the children to bed, lit the lamp and served the guest. Then she got up as if to fix the lamp, and put it out.",
+    "In the dark, they pretended to eat so the guest wouldn't feel bad. They went to bed hungry.",
+    "In the morning, the Prophet ﷺ told him that Allah was pleased with what they had done that night, and a verse was revealed about people like them (59:9)."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 3798",
+     "url": "https://sunnah.com/bukhari:3798",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 59:9",
+     "url": "https://quran.com/59/9",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "When did someone give you something they needed themselves?",
+   "answers": [
+    "A parent",
+    "A friend",
+    "A stranger",
+    "I can't remember"
+   ],
+   "action": "Give someone the better half today: the bigger piece, the better seat, the last one.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 1
+  },
+  {
+   "id": "w08d2",
+   "title": "The garden he loved most",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 3,
+    "verse": 92,
+    "ref": "Aal-i-Imraan 3:92",
+    "arabic": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+    "english": "You will never attain righteousness[40] until you spend in charity from what you love. Whatever you spend, Allah is All-Knowing of it.",
+    "footnotes": "[40] \"Al-Birr\" is sincere piety which leads to the great bounty and Paradise."
+   },
+   "summary": "Give from what you love, not only from what you don't need.",
+   "cards": [
+    "Abu Talha had more date palms than anyone among the Ansar in Madinah. His favourite was a garden called Bayruha, facing the Prophet's ﷺ mosque.",
+    "The Prophet ﷺ used to go in and drink its sweet water.",
+    "Then this was revealed: \"You will never attain righteousness until you spend in charity from what you love\" (3:92).",
+    "Abu Talha went to the Prophet ﷺ and said that Bayruha was what he loved most, and that he was giving it for the sake of Allah.",
+    "The Prophet ﷺ praised it, and suggested he give it to his own relatives. So he shared it among his family and cousins."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 1461",
+     "url": "https://sunnah.com/bukhari:1461",
+     "checked": "2026-12-30"
+    },
+    {
+     "label": "Quran 3:92",
+     "url": "https://quran.com/3/92",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What do you own that would be hard to give away?",
+   "answers": [
+    "Money",
+    "Time",
+    "Something special",
+    "My comfort"
+   ],
+   "action": "Give away one thing you actually like today, not something you were going to throw out.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 2
+  },
+  {
+   "id": "w08d3",
+   "title": "One date",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 76,
+    "verse": 8,
+    "ref": "Al-Insaan 76:8",
+    "arabic": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+    "english": "and they give food, despite their love for it[4], to the needy, the orphans, and the captives,",
+    "footnotes": "[4] Or \"out of love for Him (Allah)\"."
+   },
+   "summary": "You don't need a lot to be generous. One date was enough.",
+   "cards": [
+    "A woman came to Aisha with her two daughters, asking for help.",
+    "Aisha looked, and all she had was a single date. She gave it.",
+    "The mother split it between her two girls. She ate nothing herself, and they left.",
+    "When the Prophet ﷺ came home, Aisha told him about it. He said that whoever is tested with daughters and treats them well, they will be a shield for them from the Fire.",
+    "Two people were generous in that room: the one who gave her only date, and the one who didn't taste it."
+   ],
+   "sources": [
+    {
+     "label": "Sahih al-Bukhari 1418",
+     "url": "https://sunnah.com/bukhari:1418",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "What stops you giving a small amount?",
+   "answers": [
+    "It feels too little",
+    "I forget",
+    "I'm short myself",
+    "Nothing, I do it"
+   ],
+   "action": "Give something small today, even if it feels like too little: a coin, a snack, ten minutes.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 3
+  },
+  {
+   "id": "w08d4",
+   "title": "A voice in the cloud",
+   "kind": "Hadith story",
+   "ayah": {
+    "surah": 34,
+    "verse": 39,
+    "ref": "Saba 34:39",
+    "arabic": "قُلْ إِنَّ رَبِّى يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُ لَهُۥ وَمَآ أَنفَقْتُم مِّن شَىْءٍ فَهُوَ يُخْلِفُهُۥ وَهُوَ خَيْرُ ٱلرَّٰزِقِينَ",
+    "english": "Say, “My Lord extends provision to whom He wills of His slaves or restricts it. Whatever you spend in charity, He will compensate for it, for He is the Best of Providers.”",
+    "footnotes": ""
+   },
+   "summary": "What you give away for Allah does not leave you with less.",
+   "cards": [
+    "The Prophet ﷺ told of a man in an empty land who heard a voice in a cloud: water the garden of so-and-so.",
+    "The cloud moved and poured its rain onto rocky ground. The water ran into a channel, and he followed it.",
+    "It led to a man working in his garden. The traveller asked his name. It was the name he had heard in the cloud.",
+    "He asked: what do you do, that this happens for you?",
+    "The man said he looks at what his garden grows. He gives a third in charity, he and his family eat a third, and he puts a third back into the land."
+   ],
+   "sources": [
+    {
+     "label": "Sahih Muslim 2984a",
+     "url": "https://sunnah.com/muslim:2984a",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "If your income was split in three, what would you change?",
+   "answers": [
+    "Give more",
+    "Save more",
+    "Waste less",
+    "I'm not sure"
+   ],
+   "action": "Choose a small, regular amount to give, weekly or monthly, and set it up today.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 4
+  },
+  {
+   "id": "w08d5",
+   "title": "Ibrahim's guests",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 51,
+    "verse": 26,
+    "ref": "Adh-Dhaariyat 51:26",
+    "arabic": "فَرَاغَ إِلَىٰٓ أَهْلِهِۦ فَجَآءَ بِعِجْلٍ سَمِينٍ",
+    "english": "Then he went quickly to his household, and came with a fat [roasted] calf,",
+    "footnotes": ""
+   },
+   "summary": "Generosity is quick and quiet, and it brings its best.",
+   "cards": [
+    "Strangers came to Prophet Ibrahim and greeted him with peace. He greeted them back, though he didn't know them (51:25).",
+    "He didn't ask if they were hungry. \"Then he went quickly to his household, and came with a fat calf\" (51:26).",
+    "He placed it in front of them himself and said: \"Will you not eat?\" (51:27).",
+    "They were angels, and they had come with good news: a son (51:28).",
+    "Look at how he did it: quickly, without announcing it, with the best he had, and served by his own hand."
+   ],
+   "sources": [
+    {
+     "label": "Quran 51:24–28",
+     "url": "https://quran.com/51/24-28",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "How do you feel when someone turns up without warning?",
+   "answers": [
+    "Happy",
+    "Stressed",
+    "Depends who it is"
+   ],
+   "action": "Offer someone a drink or food today before they ask.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 5
+  },
+  {
+   "id": "w08d6",
+   "title": "The garden that was gone",
+   "kind": "Quran story",
+   "ayah": {
+    "surah": 68,
+    "verse": 32,
+    "ref": "Al-Qalam 68:32",
+    "arabic": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+    "english": "Our Lord may give us something better than this. We certainly turn to our Lord in hope[7].”",
+    "footnotes": "[7] Of His forgiveness and bounty."
+   },
+   "summary": "Holding on too tightly can cost more than giving.",
+   "cards": [
+    "Some people owned a garden, and swore they would harvest all of it early in the morning (68:17).",
+    "They whispered to one another on the way: \"Not a single poor person should enter your garden today\" (68:24).",
+    "But in the night, while they slept, it had been struck and turned to ashes (68:19–20). They thought they had lost their way.",
+    "Then they understood, and said: \"Glory be to our Lord! We were truly wrongdoers\" (68:29).",
+    "And they turned back with hope: \"Our Lord may give us something better than this\" (68:32)."
+   ],
+   "sources": [
+    {
+     "label": "Quran 68:17–33",
+     "url": "https://quran.com/68/17-33",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Is there something you hide so you won't be asked to share it?",
+   "answers": [
+    "Yes, honestly",
+    "Sometimes",
+    "No"
+   ],
+   "action": "Share something today that you would normally keep quiet about: food, a contact, a skill, a good deal.",
+   "week": 8,
+   "theme": "Generosity",
+   "dayOfWeek": 6
+  },
+  {
+   "id": "w08d7",
+   "title": "One grain",
+   "kind": "Quran teaching",
+   "ayah": {
+    "surah": 2,
+    "verse": 261,
+    "ref": "Al-Baqara 2:261",
+    "arabic": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنۢبُلَةٍ مِّا۟ئَةُ حَبَّةٍ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+    "english": "The likeness of those who spend their wealth in the way of Allah is like a grain that sprouts seven ears, each ear bearing a hundred grains. And Allah gives multiple [rewards] for whom He wills. And Allah is All-Encompassing, All-Knowing.",
+    "footnotes": ""
+   },
+   "summary": "Allah can grow a small gift into more than you will ever see.",
+   "cards": [
+    "Allah compares giving to a single grain (2:261).",
+    "It \"sprouts seven ears, each ear bearing a hundred grains\" (2:261).",
+    "One becomes seven hundred, and He gives more to whom He wills.",
+    "This week you met people who gave: a family in the dark, Abu Talha, a mother with one date, a farmer, and Ibrahim. You also met some who held back, and turned to Allah.",
+    "You may never see what your one grain becomes."
+   ],
+   "sources": [
+    {
+     "label": "Quran 2:261",
+     "url": "https://quran.com/2/261",
+     "checked": "2026-12-30"
+    }
+   ],
+   "reflect": "Which kind of giving suits you best?",
+   "answers": [
+    "Money",
+    "Time",
+    "Food",
+    "Kind words"
+   ],
+   "action": "Plant one grain today: give, teach, or start something good that could go on without you.",
+   "week": 8,
+   "theme": "Generosity",
    "dayOfWeek": 7
   }
  ]

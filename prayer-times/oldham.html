@@ -73,13 +73,17 @@ details p,details ul{margin:10px 0 0;color:var(--ink2)}
 .feat .shot{background:var(--card2);margin:10px 10px 0;border-radius:18px;height:300px;overflow:hidden;display:flex;justify-content:center;align-items:flex-start;padding-top:22px}
 .feat .shot img{width:62%;height:auto;display:block;border-radius:22px;border:5px solid var(--ink);box-shadow:0 20px 40px rgba(0,0,0,.15)}
 .feat .txt{padding:20px 22px 24px}.feat h3{margin:0 0 6px;font-size:22px}.feat p{margin:0;color:var(--ink2)}
-.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:28px}
 .theme{color:var(--ink);text-decoration:none;border-radius:22px;padding:22px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
 .theme h3{font-size:26px;margin:0}.theme p{margin:0;font-size:15px}
 .t1{background:#fbf3df}.t1 h3 span{border-bottom:3px solid var(--hl)}
 .t2{background:#e8f3ec}.t2 h3 span{background:#c9ead6;padding:0 4px}
 .t3{background:#0f1b3d;color:#e9ecf7}.t3 p{color:#b8c0dc}.t3 h3 span{outline:1.5px solid #7aa2ff;outline-offset:3px}
 .t4{background:#f3ecf8}.t4 h3 span{color:#7b3fb0}
+.t5{background:#e3f3f3}.t5 h3 span{border-bottom:3px solid #3fa3a0}
+.t6{background:#2b2150;color:#efeaff}.t6 p{color:#c3b8e6}.t6 h3 span{background:#4a3a86;padding:0 4px}
+.t7{background:#fdeedd}.t7 h3 span{color:#a85a10}
+.t8{background:#e9f2dc}.t8 h3 span{outline:1.5px solid #6f9a3a;outline-offset:3px}
 .tool{background:var(--card);border-radius:24px;padding:22px;margin:22px 0}.tool .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.tool select{font:inherit;font-size:15px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink)}
 .ptg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}@media(min-width:700px){.ptg{grid-template-columns:repeat(6,1fr)}}.ptc{background:#fff;border-radius:16px;padding:12px 14px}.ptc span{display:block;color:var(--ink2);font-size:14px}.ptc b{font-size:24px;font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.ptc.on{background:var(--ink);color:#fff}.ptc.on span{color:#cfc8bc}
 .ptn{margin-top:12px;color:var(--ink2)}.ptn b{color:var(--ink)}
@@ -91,9 +95,9 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:34px 0 44px;colo
 <main class="wrap"><p class="crumbs"><a href="/prayer-times/">Prayer times</a> › Oldham</p>
 <h1>Prayer times in Oldham today</h1>
 <div class="tool" id="pt" data-lat="53.5409" data-lng="-2.1114">
-<p class="fine" id="pt-date">Sunday, 13 December 2026 · 4 Rajab 1448 AH</p>
-<div class="ptg" id="pt-today"><div class="ptc"><span>Fajr</span><b>06:35</b></div><div class="ptc"><span>Sunrise</span><b>08:17</b></div><div class="ptc"><span>Dhuhr</span><b>12:08</b></div><div class="ptc"><span>Asr</span><b>13:33</b></div><div class="ptc"><span>Maghrib</span><b>15:51</b></div><div class="ptc"><span>Isha</span><b>17:26</b></div></div>
-<p class="ptn" id="pt-next">Times shown for Sunday, 13 December 2026. Open this page with JavaScript on to see today's live times and the next prayer.</p>
+<p class="fine" id="pt-date">Wednesday, 30 December 2026 · 21 Rajab 1448 AH</p>
+<div class="ptg" id="pt-today"><div class="ptc"><span>Fajr</span><b>06:43</b></div><div class="ptc"><span>Sunrise</span><b>08:25</b></div><div class="ptc"><span>Dhuhr</span><b>12:16</b></div><div class="ptc"><span>Asr</span><b>13:42</b></div><div class="ptc"><span>Maghrib</span><b>16:00</b></div><div class="ptc"><span>Isha</span><b>17:35</b></div></div>
+<p class="ptn" id="pt-next">Times shown for Wednesday, 30 December 2026. Open this page with JavaScript on to see today's live times and the next prayer.</p>
 <div class="row"><label class="fine" style="display:flex;flex-direction:column;gap:4px">Calculation method<select id="pt-method"><option value="moonsighting">Moonsighting Committee</option><option value="mwl">Muslim World League</option><option value="karachi">Karachi (Hanafi scholars)</option><option value="isna">ISNA (North America)</option><option value="egyptian">Egyptian</option><option value="ummalqura">Umm al-Qura</option></select></label><label class="fine" style="display:flex;flex-direction:column;gap:4px">Asr<select id="pt-asr"><option value="shafi">Standard (Shafi'i, Maliki, Hanbali)</option><option value="hanafi">Hanafi</option></select></label></div>
 </div>
 <h2 id="pt-month-title">This month</h2>
