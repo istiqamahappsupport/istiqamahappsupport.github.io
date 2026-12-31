@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Stoke-on-Trent
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060200Z
+DTEND:20270208T060700Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170900Z
+DTEND:20270208T171400Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T060100Z
+DTEND:20270209T060600Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171100Z
+DTEND:20270209T171600Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055900Z
+DTEND:20270210T060400Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171300Z
+DTEND:20270210T171800Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055700Z
+DTEND:20270211T060200Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171500Z
+DTEND:20270211T172000Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055500Z
+DTEND:20270212T060000Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171700Z
+DTEND:20270212T172200Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055300Z
+DTEND:20270213T055800Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171900Z
+DTEND:20270213T172400Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055100Z
+DTEND:20270214T055600Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172100Z
+DTEND:20270214T172600Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054900Z
+DTEND:20270215T055400Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172300Z
+DTEND:20270215T172800Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054800Z
+DTEND:20270216T055300Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172500Z
+DTEND:20270216T173000Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054600Z
+DTEND:20270217T055100Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172700Z
+DTEND:20270217T173200Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054400Z
+DTEND:20270218T054900Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172900Z
+DTEND:20270218T173400Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054200Z
+DTEND:20270219T054700Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173100Z
+DTEND:20270219T173600Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054000Z
+DTEND:20270220T054500Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173200Z
+DTEND:20270220T173700Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053800Z
+DTEND:20270221T054300Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173400Z
+DTEND:20270221T173900Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053600Z
+DTEND:20270222T054100Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173600Z
+DTEND:20270222T174100Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053300Z
+DTEND:20270223T053800Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173800Z
+DTEND:20270223T174300Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053100Z
+DTEND:20270224T053600Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174000Z
+DTEND:20270224T174500Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052900Z
+DTEND:20270225T053400Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174200Z
+DTEND:20270225T174700Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052700Z
+DTEND:20270226T053200Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174400Z
+DTEND:20270226T174900Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052500Z
+DTEND:20270227T053000Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174600Z
+DTEND:20270227T175100Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052300Z
+DTEND:20270228T052800Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174800Z
+DTEND:20270228T175300Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052100Z
+DTEND:20270301T052600Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T175000Z
+DTEND:20270301T175500Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051900Z
+DTEND:20270302T052400Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175100Z
+DTEND:20270302T175600Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051600Z
+DTEND:20270303T052100Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175300Z
+DTEND:20270303T175800Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051400Z
+DTEND:20270304T051900Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175500Z
+DTEND:20270304T180000Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051200Z
+DTEND:20270305T051700Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175700Z
+DTEND:20270305T180200Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051000Z
+DTEND:20270306T051500Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175900Z
+DTEND:20270306T180400Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050800Z
+DTEND:20270307T051300Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180100Z
+DTEND:20270307T180600Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050500Z
+DTEND:20270308T051000Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180300Z
+DTEND:20270308T180800Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050300Z
+DTEND:20270309T050800Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-stoke-on-trent@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180400Z
+DTEND:20270309T180900Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/stoke-on-trent
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

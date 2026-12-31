@@ -1,18 +1,46 @@
 # Istiqamah
 
-> Istiqamah: Daily Deen Streak is an iPhone app by NOMDON TECH LTD (UK). Each day: one ayah (Arabic and English), a short story from the Quran or authentic hadith, a reflection question and one small action, with streaks, badges, prayer times and a Ramadan mode. No account, no tracking.
+> Istiqamah: Daily Quran Habit is an iPhone app by NOMDON TECH LTD (UK). Each day: one ayah (Arabic and English), a short story from the Quran or authentic hadith, a reflection question and one small action, with streaks, badges, prayer times and a Ramadan mode. No account, no tracking.
 
 Every story cites its sources (Quran references and hadith numbers, e.g. Sahih al-Bukhari, Sahih Muslim). Quran text is from the Tanzil Project (CC BY 3.0) and the English translation is the Rowwad Translation Center's, via QuranEnc.com, both unchanged. The team checks references against their sources; it does not claim scholarly review.
 
 ## Pages
 - [Stories](https://istiqamah.xyz/stories/): short sourced stories by theme (patience, gratitude, trust in Allah, honesty)
-- [Ramadan 2027 timetables](https://istiqamah.xyz/ramadan-2027/): suhoor and iftar times for 25 UK and Irish cities (Moonsighting Committee method; Ramadan expected 2027-02-08 to 2027-03-08, Eid 2027-03-09)
+- [About and how sources are checked](https://istiqamah.xyz/about)
+- [Du'as](https://istiqamah.xyz/duas/): 29 pages of everyday du'as with Arabic, transliteration, meaning and hadith source
+- [Ramadan 2027 timetables](https://istiqamah.xyz/ramadan-2027/): suhoor and iftar times for 25 UK cities (Moonsighting Committee method). First fast expected 2027-02-08
+- [When Ramadan 2027 starts in the UK](https://istiqamah.xyz/blog/when-does-ramadan-2027-start-uk), with the moon's position over UK cities
+- [Eid al-Fitr 2027 in the UK](https://istiqamah.xyz/blog/eid-al-fitr-2027-uk-date): 2027-03-09 on the Saudi calendar, most likely 2027-03-10 for mosques that wait for a UK sighting
+- [Islamic calendar 2027 UK](https://istiqamah.xyz/blog/islamic-calendar-2027-uk)
 - [Prayer times today](https://istiqamah.xyz/prayer-times/): live daily prayer times and monthly timetables for 25 UK cities
-- [Islamic date today](https://istiqamah.xyz/islamic-date-today): live Hijri date (Umm al-Qura) and 2027 month starts
-- [Ramadan 2027 countdown](https://istiqamah.xyz/ramadan-2027-countdown): live countdown to 2027-02-08 and Eid al-Fitr 2027-03-09
-- [Laylat al-Qadr 2027](https://istiqamah.xyz/guides/laylat-al-qadr-2027): odd-night dates and the du'a (Tirmidhi 3513)
-- [Ramadan du'as](https://istiqamah.xyz/guides/ramadan-duas): iftar du'a (Abu Dawud 2357) and Laylat al-Qadr du'a
-- [Blog](https://istiqamah.xyz/blog/): 104 practical, sourced guides (Ramadan 2027 UK, prayer times, Islamic dates 2027, daily habits, meanings of du'as and stories)
+- [Islamic date today](https://istiqamah.xyz/islamic-date-today) and [Ramadan countdown](https://istiqamah.xyz/ramadan-2027-countdown)
+- [Tasbih counter](https://istiqamah.xyz/tasbih-counter) and [Quran planner](https://istiqamah.xyz/quran-planner): free tools
+
+## Guides
+- [How to wake up for Fajr: what works, and when Fajr is all year](https://istiqamah.xyz/blog/how-to-wake-up-for-fajr): Practical ways to wake up for Fajr, with Fajr and sunrise times in London and Glasgow for every month of 2027, so you know how much time you really have.
+- [Tahajjud: how to pray it, and when the last third begins](https://istiqamah.xyz/blog/tahajjud-night-prayer-beginners): How to pray tahajjud, how many rak'ahs and when the last third of the night starts in the UK for each month of 2027, with an easy way to work it out.
+- [Jumu'ah: a simple guide to Friday prayer in the UK](https://istiqamah.xyz/blog/jummah-friday-prayer-guide): What happens at Jumu'ah, when to arrive, how many rak'ahs and how to fit it into a UK work or school day, with sources and a first-timer's guide.
+- [How to build a daily Quran habit that lasts](https://istiqamah.xyz/blog/build-daily-quran-habit): Read one page a day and you'll finish the Quran in about 20 months. How to choose an amount, a time and a place, and what to do on the days you miss.
+- [How to learn about Islam: where to start, in plain English](https://istiqamah.xyz/blog/learn-about-islam-where-to-start): New to Islam, or just curious? What Muslims believe in one minute, how to start reading the Quran, words you'll hear and a gentle 7-day plan. No jargon.
+- [Best Muslim habit apps for iPhone (2027): an honest comparison](https://istiqamah.xyz/blog/best-muslim-habit-apps-iphone): Istiqamah, Quranly, Muslim Pro, Tarteel, Pillars and Yawm compared on price, ads, privacy and what each does best. We make one of them, and say so.
+- [How the Istiqamah app works: a 2-minute daily Quran habit](https://istiqamah.xyz/blog/istiqamah-app-how-it-works): One ayah, one short story and one small action a day, plus the whole Quran to swipe through. What's free, what's in Pro and how Istiqamah keeps you going.
+- [38 Rabbana du'as from the Quran, grouped by need](https://istiqamah.xyz/blog/rabbana-duas-from-the-quran): 38 Rabbana du'as from the Quran in Arabic with English meaning, grouped by what you need: forgiveness, family, patience, guidance and more.
+- [When does Ramadan 2027 start in the UK?](https://istiqamah.xyz/blog/when-does-ramadan-2027-start-uk): Ramadan 2027 is expected to start in the UK on Monday 8 February, with the first taraweeh on Sunday 7 February. Eid is 9 or 10 March. Here's why.
+- [Eid al-Fitr 2027 in the UK: 9 or 10 March?](https://istiqamah.xyz/blog/eid-al-fitr-2027-uk-date): Eid al-Fitr 2027 in the UK is Tuesday 9 March or Wednesday 10 March. See why the moon causes the split, which mosques expect which day and how to plan.
+- [How to prepare for Ramadan 2027: a plan from now to day one](https://istiqamah.xyz/blog/how-to-prepare-for-ramadan-2027): A simple week-by-week plan to get ready for Ramadan 2027: make-up fasts, Quran, sleep, work, food and one habit you can keep all month.
+- [Finish the Quran in Ramadan 2027: pages a day, worked out](https://istiqamah.xyz/blog/ramadan-2027-quran-khatam-plan): To finish the Quran in 29 days, read 21 pages a day, or about 4 pages after each prayer. See plans for 1 khatam, half or a juz a week, plus a free planner.
+- [Fasting hours in the UK for Ramadan 2027, city by city](https://istiqamah.xyz/blog/fasting-hours-uk-ramadan-2027): How long is each fast in Ramadan 2027? About 11 hours on day one and 13 hours by the end. See suhoor, iftar and hours for 25 UK cities.
+- [Taraweeh prayer: how to pray it, how long and how many rak'ahs](https://istiqamah.xyz/blog/taraweeh-prayer-guide): Taraweeh is prayed in twos after Isha every night of Ramadan. How to pray it, 8 or 20 rak'ahs, how long it takes, praying at home and first-night tips.
+- [Zakat al-Fitr 2027 in the UK: how much, who pays and when](https://istiqamah.xyz/blog/zakat-al-fitr-explained): Zakat al-Fitr (fitrana) in the UK is about £5 to £7 per person for 2027. Who pays, how it's worked out, the deadline before Eid and where to give.
+- [The last ten nights of Ramadan 2027: dates and a real plan](https://istiqamah.xyz/blog/last-ten-nights-ramadan-plan): The last ten nights of Ramadan 2027 begin on Saturday 27 February. See the odd nights with weekdays, a plan for people who work and what to do each night.
+- [What breaks your fast, and what doesn't? A clear list](https://istiqamah.xyz/blog/what-breaks-your-fast): Eating, drinking and intimacy break a fast. Forgetting, swallowing saliva and blood tests don't. A clear list with sources, and where scholars differ.
+- [Who doesn't have to fast in Ramadan? A clear guide](https://istiqamah.xyz/blog/who-is-exempt-from-fasting): People who are ill, travelling, pregnant, breastfeeding, on their period, elderly or not yet adults may not have to fast. What each does instead, with sources.
+- [Making up missed fasts before Ramadan 2027: a simple plan](https://istiqamah.xyz/blog/make-up-missed-fasts-before-ramadan-2027): Try to finish missed fasts by Friday 5 February 2027. January fasts are only 9 to 11 hours in the UK. A weekly plan, the rules and what if you run out of time.
+- [Six days of Shawwal 2027: dates, rules and an easy plan](https://istiqamah.xyz/blog/six-days-of-shawwal): Fast any six days in Shawwal after Eid, from about 10 March to 7 April 2027. The hadith, a ready-made Monday and Thursday plan and how to combine make-ups.
+- [Sha'ban 2027: when it starts and how to use it](https://istiqamah.xyz/blog/shaban-2027): Sha'ban 1448 is expected to begin on Saturday 9 January 2027. Why the Prophet ﷺ fasted so much in it, the date of the middle night and a four-week plan.
+- [Islamic calendar 2027 UK: every key date in one table](https://istiqamah.xyz/blog/islamic-calendar-2027-uk): All the key Islamic dates in 2027 for the UK: Ramadan 8 February, Eid al-Fitr 9 or 10 March, Eid al-Adha 16 or 17 May, Islamic New Year, Ashura and more.
+
+## Help
 - [Support](https://istiqamah.xyz/support.html) and [Privacy](https://istiqamah.xyz/privacy.html)
 
 Contact: istiqamahappsupport@gmail.com

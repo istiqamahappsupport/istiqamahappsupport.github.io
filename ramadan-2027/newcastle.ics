@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Newcastle
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060600Z
+DTEND:20270208T061100Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170100Z
+DTEND:20270208T170600Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T060400Z
+DTEND:20270209T060900Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170300Z
+DTEND:20270209T170800Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T060200Z
+DTEND:20270210T060700Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T170500Z
+DTEND:20270210T171000Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T060000Z
+DTEND:20270211T060500Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T170700Z
+DTEND:20270211T171200Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055800Z
+DTEND:20270212T060300Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T170900Z
+DTEND:20270212T171400Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055600Z
+DTEND:20270213T060100Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171100Z
+DTEND:20270213T171600Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055400Z
+DTEND:20270214T055900Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171300Z
+DTEND:20270214T171800Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T055200Z
+DTEND:20270215T055700Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T171600Z
+DTEND:20270215T172100Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054900Z
+DTEND:20270216T055400Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T171800Z
+DTEND:20270216T172300Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054700Z
+DTEND:20270217T055200Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172000Z
+DTEND:20270217T172500Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054500Z
+DTEND:20270218T055000Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172200Z
+DTEND:20270218T172700Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054300Z
+DTEND:20270219T054800Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172400Z
+DTEND:20270219T172900Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054100Z
+DTEND:20270220T054600Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T172600Z
+DTEND:20270220T173100Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053900Z
+DTEND:20270221T054400Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T172800Z
+DTEND:20270221T173300Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053600Z
+DTEND:20270222T054100Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173000Z
+DTEND:20270222T173500Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053400Z
+DTEND:20270223T053900Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173200Z
+DTEND:20270223T173700Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053200Z
+DTEND:20270224T053700Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173400Z
+DTEND:20270224T173900Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T053000Z
+DTEND:20270225T053500Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173600Z
+DTEND:20270225T174100Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052700Z
+DTEND:20270226T053200Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T173800Z
+DTEND:20270226T174300Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052500Z
+DTEND:20270227T053000Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174000Z
+DTEND:20270227T174500Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052300Z
+DTEND:20270228T052800Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174300Z
+DTEND:20270228T174800Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052100Z
+DTEND:20270301T052600Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174500Z
+DTEND:20270301T175000Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051800Z
+DTEND:20270302T052300Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174700Z
+DTEND:20270302T175200Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051600Z
+DTEND:20270303T052100Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T174900Z
+DTEND:20270303T175400Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051400Z
+DTEND:20270304T051900Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175100Z
+DTEND:20270304T175600Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051100Z
+DTEND:20270305T051600Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175300Z
+DTEND:20270305T175800Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050900Z
+DTEND:20270306T051400Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175500Z
+DTEND:20270306T180000Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050600Z
+DTEND:20270307T051100Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175700Z
+DTEND:20270307T180200Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050400Z
+DTEND:20270308T050900Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T175900Z
+DTEND:20270308T180400Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050200Z
+DTEND:20270309T050700Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-newcastle@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180100Z
+DTEND:20270309T180600Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/newcastle
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Edinburgh
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T061500Z
+DTEND:20270208T062000Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170400Z
+DTEND:20270208T170900Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T061300Z
+DTEND:20270209T061800Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170600Z
+DTEND:20270209T171100Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T061100Z
+DTEND:20270210T061600Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T170800Z
+DTEND:20270210T171300Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T060900Z
+DTEND:20270211T061400Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171000Z
+DTEND:20270211T171500Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T060700Z
+DTEND:20270212T061200Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171300Z
+DTEND:20270212T171800Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T060400Z
+DTEND:20270213T060900Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171500Z
+DTEND:20270213T172000Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T060200Z
+DTEND:20270214T060700Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171700Z
+DTEND:20270214T172200Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T060000Z
+DTEND:20270215T060500Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T171900Z
+DTEND:20270215T172400Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T055800Z
+DTEND:20270216T060300Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172100Z
+DTEND:20270216T172600Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T055600Z
+DTEND:20270217T060100Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172300Z
+DTEND:20270217T172800Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T055300Z
+DTEND:20270218T055800Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172600Z
+DTEND:20270218T173100Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T055100Z
+DTEND:20270219T055600Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172800Z
+DTEND:20270219T173300Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054900Z
+DTEND:20270220T055400Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173000Z
+DTEND:20270220T173500Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T054700Z
+DTEND:20270221T055200Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173200Z
+DTEND:20270221T173700Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T054400Z
+DTEND:20270222T054900Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173400Z
+DTEND:20270222T173900Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T054200Z
+DTEND:20270223T054700Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173700Z
+DTEND:20270223T174200Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T054000Z
+DTEND:20270224T054500Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173900Z
+DTEND:20270224T174400Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T053700Z
+DTEND:20270225T054200Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174100Z
+DTEND:20270225T174600Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T053500Z
+DTEND:20270226T054000Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174300Z
+DTEND:20270226T174800Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T053300Z
+DTEND:20270227T053800Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174500Z
+DTEND:20270227T175000Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T053000Z
+DTEND:20270228T053500Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174700Z
+DTEND:20270228T175200Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052800Z
+DTEND:20270301T053300Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174900Z
+DTEND:20270301T175400Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T052600Z
+DTEND:20270302T053100Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175200Z
+DTEND:20270302T175700Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T052300Z
+DTEND:20270303T052800Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175400Z
+DTEND:20270303T175900Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T052100Z
+DTEND:20270304T052600Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175600Z
+DTEND:20270304T180100Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051800Z
+DTEND:20270305T052300Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175800Z
+DTEND:20270305T180300Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051600Z
+DTEND:20270306T052100Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T180000Z
+DTEND:20270306T180500Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T051300Z
+DTEND:20270307T051800Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180200Z
+DTEND:20270307T180700Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T051100Z
+DTEND:20270308T051600Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180400Z
+DTEND:20270308T180900Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050800Z
+DTEND:20270309T051300Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-edinburgh@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180600Z
+DTEND:20270309T181100Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/edinburgh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

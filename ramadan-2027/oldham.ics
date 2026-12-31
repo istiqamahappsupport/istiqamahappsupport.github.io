@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Oldham
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060400Z
+DTEND:20270208T060900Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170700Z
+DTEND:20270208T171200Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T060200Z
+DTEND:20270209T060700Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170900Z
+DTEND:20270209T171400Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T060000Z
+DTEND:20270210T060500Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171100Z
+DTEND:20270210T171600Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055800Z
+DTEND:20270211T060300Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171300Z
+DTEND:20270211T171800Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055600Z
+DTEND:20270212T060100Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171500Z
+DTEND:20270212T172000Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055400Z
+DTEND:20270213T055900Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171700Z
+DTEND:20270213T172200Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055200Z
+DTEND:20270214T055700Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171900Z
+DTEND:20270214T172400Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T055000Z
+DTEND:20270215T055500Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172100Z
+DTEND:20270215T172600Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054800Z
+DTEND:20270216T055300Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172300Z
+DTEND:20270216T172800Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054600Z
+DTEND:20270217T055100Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172500Z
+DTEND:20270217T173000Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054400Z
+DTEND:20270218T054900Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172700Z
+DTEND:20270218T173200Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054200Z
+DTEND:20270219T054700Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172900Z
+DTEND:20270219T173400Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054000Z
+DTEND:20270220T054500Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173100Z
+DTEND:20270220T173600Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053800Z
+DTEND:20270221T054300Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173300Z
+DTEND:20270221T173800Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053600Z
+DTEND:20270222T054100Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173500Z
+DTEND:20270222T174000Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053400Z
+DTEND:20270223T053900Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173700Z
+DTEND:20270223T174200Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053200Z
+DTEND:20270224T053700Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173900Z
+DTEND:20270224T174400Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T053000Z
+DTEND:20270225T053500Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174100Z
+DTEND:20270225T174600Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052800Z
+DTEND:20270226T053300Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174300Z
+DTEND:20270226T174800Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052500Z
+DTEND:20270227T053000Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174500Z
+DTEND:20270227T175000Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052300Z
+DTEND:20270228T052800Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174700Z
+DTEND:20270228T175200Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052100Z
+DTEND:20270301T052600Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174900Z
+DTEND:20270301T175400Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051900Z
+DTEND:20270302T052400Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175000Z
+DTEND:20270302T175500Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051700Z
+DTEND:20270303T052200Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175200Z
+DTEND:20270303T175700Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051400Z
+DTEND:20270304T051900Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175400Z
+DTEND:20270304T175900Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051200Z
+DTEND:20270305T051700Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175600Z
+DTEND:20270305T180100Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051000Z
+DTEND:20270306T051500Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175800Z
+DTEND:20270306T180300Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050800Z
+DTEND:20270307T051300Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180000Z
+DTEND:20270307T180500Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050500Z
+DTEND:20270308T051000Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180200Z
+DTEND:20270308T180700Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050300Z
+DTEND:20270309T050800Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-oldham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180400Z
+DTEND:20270309T180900Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/oldham
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

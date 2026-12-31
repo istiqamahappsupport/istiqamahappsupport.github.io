@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Bristol
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060000Z
+DTEND:20270208T060500Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T171500Z
+DTEND:20270208T172000Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055900Z
+DTEND:20270209T060400Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171700Z
+DTEND:20270209T172200Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055700Z
+DTEND:20270210T060200Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171900Z
+DTEND:20270210T172400Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055500Z
+DTEND:20270211T060000Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T172100Z
+DTEND:20270211T172600Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055300Z
+DTEND:20270212T055800Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T172300Z
+DTEND:20270212T172800Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055200Z
+DTEND:20270213T055700Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T172400Z
+DTEND:20270213T172900Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055000Z
+DTEND:20270214T055500Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172600Z
+DTEND:20270214T173100Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054800Z
+DTEND:20270215T055300Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172800Z
+DTEND:20270215T173300Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054600Z
+DTEND:20270216T055100Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T173000Z
+DTEND:20270216T173500Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054400Z
+DTEND:20270217T054900Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T173200Z
+DTEND:20270217T173700Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054300Z
+DTEND:20270218T054800Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T173400Z
+DTEND:20270218T173900Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054100Z
+DTEND:20270219T054600Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173500Z
+DTEND:20270219T174000Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053900Z
+DTEND:20270220T054400Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173700Z
+DTEND:20270220T174200Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053700Z
+DTEND:20270221T054200Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173900Z
+DTEND:20270221T174400Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053500Z
+DTEND:20270222T054000Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T174100Z
+DTEND:20270222T174600Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053300Z
+DTEND:20270223T053800Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T174300Z
+DTEND:20270223T174800Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053100Z
+DTEND:20270224T053600Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174400Z
+DTEND:20270224T174900Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052900Z
+DTEND:20270225T053400Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174600Z
+DTEND:20270225T175100Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052700Z
+DTEND:20270226T053200Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174800Z
+DTEND:20270226T175300Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052500Z
+DTEND:20270227T053000Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T175000Z
+DTEND:20270227T175500Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052300Z
+DTEND:20270228T052800Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T175100Z
+DTEND:20270228T175600Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052100Z
+DTEND:20270301T052600Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T175300Z
+DTEND:20270301T175800Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051900Z
+DTEND:20270302T052400Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175500Z
+DTEND:20270302T180000Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051700Z
+DTEND:20270303T052200Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175700Z
+DTEND:20270303T180200Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051500Z
+DTEND:20270304T052000Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175800Z
+DTEND:20270304T180300Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051300Z
+DTEND:20270305T051800Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T180000Z
+DTEND:20270305T180500Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051100Z
+DTEND:20270306T051600Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T180200Z
+DTEND:20270306T180700Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050800Z
+DTEND:20270307T051300Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180400Z
+DTEND:20270307T180900Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050600Z
+DTEND:20270308T051100Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180500Z
+DTEND:20270308T181000Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050400Z
+DTEND:20270309T050900Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-bristol@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180700Z
+DTEND:20270309T181200Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/bristol
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

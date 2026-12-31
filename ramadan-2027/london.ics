@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 London
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T055100Z
+DTEND:20270208T055600Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170500Z
+DTEND:20270208T171000Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T054900Z
+DTEND:20270209T055400Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170700Z
+DTEND:20270209T171200Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T054700Z
+DTEND:20270210T055200Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T170900Z
+DTEND:20270210T171400Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T054500Z
+DTEND:20270211T055000Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171100Z
+DTEND:20270211T171600Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T054400Z
+DTEND:20270212T054900Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171300Z
+DTEND:20270212T171800Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T054200Z
+DTEND:20270213T054700Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171400Z
+DTEND:20270213T171900Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054000Z
+DTEND:20270214T054500Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171600Z
+DTEND:20270214T172100Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T053800Z
+DTEND:20270215T054300Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T171800Z
+DTEND:20270215T172300Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T053700Z
+DTEND:20270216T054200Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172000Z
+DTEND:20270216T172500Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T053500Z
+DTEND:20270217T054000Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172200Z
+DTEND:20270217T172700Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T053300Z
+DTEND:20270218T053800Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172400Z
+DTEND:20270218T172900Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T053100Z
+DTEND:20270219T053600Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172500Z
+DTEND:20270219T173000Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T052900Z
+DTEND:20270220T053400Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T172700Z
+DTEND:20270220T173200Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T052700Z
+DTEND:20270221T053200Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T172900Z
+DTEND:20270221T173400Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T052500Z
+DTEND:20270222T053000Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173100Z
+DTEND:20270222T173600Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T052300Z
+DTEND:20270223T052800Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173300Z
+DTEND:20270223T173800Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T052100Z
+DTEND:20270224T052600Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173400Z
+DTEND:20270224T173900Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T051900Z
+DTEND:20270225T052400Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173600Z
+DTEND:20270225T174100Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T051700Z
+DTEND:20270226T052200Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T173800Z
+DTEND:20270226T174300Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T051500Z
+DTEND:20270227T052000Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174000Z
+DTEND:20270227T174500Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T051300Z
+DTEND:20270228T051800Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174200Z
+DTEND:20270228T174700Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051100Z
+DTEND:20270301T051600Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174300Z
+DTEND:20270301T174800Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T050900Z
+DTEND:20270302T051400Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174500Z
+DTEND:20270302T175000Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T050700Z
+DTEND:20270303T051200Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T174700Z
+DTEND:20270303T175200Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T050500Z
+DTEND:20270304T051000Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T174900Z
+DTEND:20270304T175400Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T050300Z
+DTEND:20270305T050800Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175000Z
+DTEND:20270305T175500Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050100Z
+DTEND:20270306T050600Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175200Z
+DTEND:20270306T175700Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T045900Z
+DTEND:20270307T050400Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175400Z
+DTEND:20270307T175900Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T045600Z
+DTEND:20270308T050100Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T175600Z
+DTEND:20270308T180100Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T045400Z
+DTEND:20270309T045900Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-london@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T175700Z
+DTEND:20270309T180200Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/london
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

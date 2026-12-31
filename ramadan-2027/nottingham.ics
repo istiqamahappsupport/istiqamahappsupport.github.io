@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Nottingham
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T055800Z
+DTEND:20270208T060300Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170500Z
+DTEND:20270208T171000Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055600Z
+DTEND:20270209T060100Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170700Z
+DTEND:20270209T171200Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055500Z
+DTEND:20270210T060000Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T170900Z
+DTEND:20270210T171400Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055300Z
+DTEND:20270211T055800Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171100Z
+DTEND:20270211T171600Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055100Z
+DTEND:20270212T055600Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171300Z
+DTEND:20270212T171800Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T054900Z
+DTEND:20270213T055400Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171500Z
+DTEND:20270213T172000Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054700Z
+DTEND:20270214T055200Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171700Z
+DTEND:20270214T172200Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054500Z
+DTEND:20270215T055000Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T171900Z
+DTEND:20270215T172400Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054300Z
+DTEND:20270216T054800Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172100Z
+DTEND:20270216T172600Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054100Z
+DTEND:20270217T054600Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172300Z
+DTEND:20270217T172800Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T053900Z
+DTEND:20270218T054400Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172500Z
+DTEND:20270218T173000Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T053700Z
+DTEND:20270219T054200Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172700Z
+DTEND:20270219T173200Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053500Z
+DTEND:20270220T054000Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T172800Z
+DTEND:20270220T173300Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053300Z
+DTEND:20270221T053800Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173000Z
+DTEND:20270221T173500Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053100Z
+DTEND:20270222T053600Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173200Z
+DTEND:20270222T173700Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T052900Z
+DTEND:20270223T053400Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173400Z
+DTEND:20270223T173900Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T052700Z
+DTEND:20270224T053200Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173600Z
+DTEND:20270224T174100Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052500Z
+DTEND:20270225T053000Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173800Z
+DTEND:20270225T174300Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052300Z
+DTEND:20270226T052800Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174000Z
+DTEND:20270226T174500Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052100Z
+DTEND:20270227T052600Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174200Z
+DTEND:20270227T174700Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T051900Z
+DTEND:20270228T052400Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174400Z
+DTEND:20270228T174900Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051700Z
+DTEND:20270301T052200Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174600Z
+DTEND:20270301T175100Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051400Z
+DTEND:20270302T051900Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174700Z
+DTEND:20270302T175200Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051200Z
+DTEND:20270303T051700Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T174900Z
+DTEND:20270303T175400Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051000Z
+DTEND:20270304T051500Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175100Z
+DTEND:20270304T175600Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T050800Z
+DTEND:20270305T051300Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175300Z
+DTEND:20270305T175800Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050600Z
+DTEND:20270306T051100Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175500Z
+DTEND:20270306T180000Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050300Z
+DTEND:20270307T050800Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175700Z
+DTEND:20270307T180200Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050100Z
+DTEND:20270308T050600Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T175900Z
+DTEND:20270308T180400Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T045900Z
+DTEND:20270309T050400Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-nottingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180000Z
+DTEND:20270309T180500Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/nottingham
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

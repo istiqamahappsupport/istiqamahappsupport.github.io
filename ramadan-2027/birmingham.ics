@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Birmingham
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060000Z
+DTEND:20270208T060500Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T171000Z
+DTEND:20270208T171500Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055800Z
+DTEND:20270209T060300Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171100Z
+DTEND:20270209T171600Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055600Z
+DTEND:20270210T060100Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171300Z
+DTEND:20270210T171800Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055500Z
+DTEND:20270211T060000Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171500Z
+DTEND:20270211T172000Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055300Z
+DTEND:20270212T055800Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171700Z
+DTEND:20270212T172200Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055100Z
+DTEND:20270213T055600Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171900Z
+DTEND:20270213T172400Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054900Z
+DTEND:20270214T055400Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172100Z
+DTEND:20270214T172600Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054700Z
+DTEND:20270215T055200Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172300Z
+DTEND:20270215T172800Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054500Z
+DTEND:20270216T055000Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172500Z
+DTEND:20270216T173000Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054300Z
+DTEND:20270217T054800Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172700Z
+DTEND:20270217T173200Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054200Z
+DTEND:20270218T054700Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172900Z
+DTEND:20270218T173400Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054000Z
+DTEND:20270219T054500Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173000Z
+DTEND:20270219T173500Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053800Z
+DTEND:20270220T054300Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173200Z
+DTEND:20270220T173700Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053600Z
+DTEND:20270221T054100Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173400Z
+DTEND:20270221T173900Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053400Z
+DTEND:20270222T053900Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173600Z
+DTEND:20270222T174100Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053200Z
+DTEND:20270223T053700Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173800Z
+DTEND:20270223T174300Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053000Z
+DTEND:20270224T053500Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174000Z
+DTEND:20270224T174500Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052700Z
+DTEND:20270225T053200Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174200Z
+DTEND:20270225T174700Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052500Z
+DTEND:20270226T053000Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174400Z
+DTEND:20270226T174900Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052300Z
+DTEND:20270227T052800Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174500Z
+DTEND:20270227T175000Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052100Z
+DTEND:20270228T052600Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174700Z
+DTEND:20270228T175200Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051900Z
+DTEND:20270301T052400Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174900Z
+DTEND:20270301T175400Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051700Z
+DTEND:20270302T052200Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175100Z
+DTEND:20270302T175600Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051500Z
+DTEND:20270303T052000Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175300Z
+DTEND:20270303T175800Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051300Z
+DTEND:20270304T051800Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175500Z
+DTEND:20270304T180000Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051000Z
+DTEND:20270305T051500Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175600Z
+DTEND:20270305T180100Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050800Z
+DTEND:20270306T051300Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175800Z
+DTEND:20270306T180300Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050600Z
+DTEND:20270307T051100Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180000Z
+DTEND:20270307T180500Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050400Z
+DTEND:20270308T050900Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180200Z
+DTEND:20270308T180700Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050200Z
+DTEND:20270309T050700Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-birmingham@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180400Z
+DTEND:20270309T180900Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/birmingham
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

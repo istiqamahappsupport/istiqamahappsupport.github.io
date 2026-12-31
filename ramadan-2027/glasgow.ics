@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Glasgow
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T061900Z
+DTEND:20270208T062400Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170800Z
+DTEND:20270208T171300Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T061700Z
+DTEND:20270209T062200Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171100Z
+DTEND:20270209T171600Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T061500Z
+DTEND:20270210T062000Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171300Z
+DTEND:20270210T171800Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T061300Z
+DTEND:20270211T061800Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171500Z
+DTEND:20270211T172000Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T061100Z
+DTEND:20270212T061600Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171700Z
+DTEND:20270212T172200Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T060800Z
+DTEND:20270213T061300Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171900Z
+DTEND:20270213T172400Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T060600Z
+DTEND:20270214T061100Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172100Z
+DTEND:20270214T172600Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T060400Z
+DTEND:20270215T060900Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172400Z
+DTEND:20270215T172900Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T060200Z
+DTEND:20270216T060700Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172600Z
+DTEND:20270216T173100Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T060000Z
+DTEND:20270217T060500Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172800Z
+DTEND:20270217T173300Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T055800Z
+DTEND:20270218T060300Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T173000Z
+DTEND:20270218T173500Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T055500Z
+DTEND:20270219T060000Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173200Z
+DTEND:20270219T173700Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T055300Z
+DTEND:20270220T055800Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173400Z
+DTEND:20270220T173900Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T055100Z
+DTEND:20270221T055600Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173700Z
+DTEND:20270221T174200Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T054900Z
+DTEND:20270222T055400Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173900Z
+DTEND:20270222T174400Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T054600Z
+DTEND:20270223T055100Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T174100Z
+DTEND:20270223T174600Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T054400Z
+DTEND:20270224T054900Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174300Z
+DTEND:20270224T174800Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T054200Z
+DTEND:20270225T054700Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174500Z
+DTEND:20270225T175000Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T053900Z
+DTEND:20270226T054400Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174700Z
+DTEND:20270226T175200Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T053700Z
+DTEND:20270227T054200Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T175000Z
+DTEND:20270227T175500Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T053400Z
+DTEND:20270228T053900Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T175200Z
+DTEND:20270228T175700Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T053200Z
+DTEND:20270301T053700Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T175400Z
+DTEND:20270301T175900Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T053000Z
+DTEND:20270302T053500Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175600Z
+DTEND:20270302T180100Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T052700Z
+DTEND:20270303T053200Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175800Z
+DTEND:20270303T180300Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T052500Z
+DTEND:20270304T053000Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T180000Z
+DTEND:20270304T180500Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T052200Z
+DTEND:20270305T052700Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T180200Z
+DTEND:20270305T180700Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T052000Z
+DTEND:20270306T052500Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T180400Z
+DTEND:20270306T180900Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T051800Z
+DTEND:20270307T052300Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180600Z
+DTEND:20270307T181100Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T051500Z
+DTEND:20270308T052000Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180800Z
+DTEND:20270308T181300Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T051300Z
+DTEND:20270309T051800Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-glasgow@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T181100Z
+DTEND:20270309T181600Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/glasgow
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

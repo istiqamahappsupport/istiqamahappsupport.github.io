@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Derby
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T055900Z
+DTEND:20270208T060400Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170700Z
+DTEND:20270208T171200Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055800Z
+DTEND:20270209T060300Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170900Z
+DTEND:20270209T171400Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055600Z
+DTEND:20270210T060100Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171000Z
+DTEND:20270210T171500Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T055400Z
+DTEND:20270211T055900Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171200Z
+DTEND:20270211T171700Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055200Z
+DTEND:20270212T055700Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171400Z
+DTEND:20270212T171900Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055000Z
+DTEND:20270213T055500Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171600Z
+DTEND:20270213T172100Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054800Z
+DTEND:20270214T055300Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171800Z
+DTEND:20270214T172300Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054700Z
+DTEND:20270215T055200Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172000Z
+DTEND:20270215T172500Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T054500Z
+DTEND:20270216T055000Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172200Z
+DTEND:20270216T172700Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054300Z
+DTEND:20270217T054800Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172400Z
+DTEND:20270217T172900Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054100Z
+DTEND:20270218T054600Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172600Z
+DTEND:20270218T173100Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T053900Z
+DTEND:20270219T054400Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172800Z
+DTEND:20270219T173300Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053700Z
+DTEND:20270220T054200Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173000Z
+DTEND:20270220T173500Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T053500Z
+DTEND:20270221T054000Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173200Z
+DTEND:20270221T173700Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053300Z
+DTEND:20270222T053800Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173400Z
+DTEND:20270222T173900Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053100Z
+DTEND:20270223T053600Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173600Z
+DTEND:20270223T174100Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T052800Z
+DTEND:20270224T053300Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173700Z
+DTEND:20270224T174200Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052600Z
+DTEND:20270225T053100Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173900Z
+DTEND:20270225T174400Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T052400Z
+DTEND:20270226T052900Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174100Z
+DTEND:20270226T174600Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052200Z
+DTEND:20270227T052700Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174300Z
+DTEND:20270227T174800Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052000Z
+DTEND:20270228T052500Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174500Z
+DTEND:20270228T175000Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051800Z
+DTEND:20270301T052300Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174700Z
+DTEND:20270301T175200Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051600Z
+DTEND:20270302T052100Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174900Z
+DTEND:20270302T175400Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051300Z
+DTEND:20270303T051800Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175100Z
+DTEND:20270303T175600Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051100Z
+DTEND:20270304T051600Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175200Z
+DTEND:20270304T175700Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T050900Z
+DTEND:20270305T051400Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175400Z
+DTEND:20270305T175900Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050700Z
+DTEND:20270306T051200Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175600Z
+DTEND:20270306T180100Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050500Z
+DTEND:20270307T051000Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175800Z
+DTEND:20270307T180300Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050200Z
+DTEND:20270308T050700Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180000Z
+DTEND:20270308T180500Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050000Z
+DTEND:20270309T050500Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-derby@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180200Z
+DTEND:20270309T180700Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/derby
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

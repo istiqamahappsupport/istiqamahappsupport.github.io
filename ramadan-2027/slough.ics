@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Slough
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T055200Z
+DTEND:20270208T055700Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170700Z
+DTEND:20270208T171200Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055100Z
+DTEND:20270209T055600Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170900Z
+DTEND:20270209T171400Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T054900Z
+DTEND:20270210T055400Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171100Z
+DTEND:20270210T171600Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T054700Z
+DTEND:20270211T055200Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171300Z
+DTEND:20270211T171800Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T054600Z
+DTEND:20270212T055100Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171400Z
+DTEND:20270212T171900Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T054400Z
+DTEND:20270213T054900Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171600Z
+DTEND:20270213T172100Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054200Z
+DTEND:20270214T054700Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171800Z
+DTEND:20270214T172300Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054000Z
+DTEND:20270215T054500Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172000Z
+DTEND:20270215T172500Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T053800Z
+DTEND:20270216T054300Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172200Z
+DTEND:20270216T172700Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T053700Z
+DTEND:20270217T054200Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172400Z
+DTEND:20270217T172900Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T053500Z
+DTEND:20270218T054000Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172500Z
+DTEND:20270218T173000Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T053300Z
+DTEND:20270219T053800Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172700Z
+DTEND:20270219T173200Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053100Z
+DTEND:20270220T053600Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T172900Z
+DTEND:20270220T173400Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T052900Z
+DTEND:20270221T053400Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173100Z
+DTEND:20270221T173600Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T052700Z
+DTEND:20270222T053200Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173300Z
+DTEND:20270222T173800Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T052500Z
+DTEND:20270223T053000Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173400Z
+DTEND:20270223T173900Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T052300Z
+DTEND:20270224T052800Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173600Z
+DTEND:20270224T174100Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052100Z
+DTEND:20270225T052600Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173800Z
+DTEND:20270225T174300Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T051900Z
+DTEND:20270226T052400Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174000Z
+DTEND:20270226T174500Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T051700Z
+DTEND:20270227T052200Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174200Z
+DTEND:20270227T174700Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T051500Z
+DTEND:20270228T052000Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174300Z
+DTEND:20270228T174800Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051300Z
+DTEND:20270301T051800Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174500Z
+DTEND:20270301T175000Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051100Z
+DTEND:20270302T051600Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174700Z
+DTEND:20270302T175200Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T050900Z
+DTEND:20270303T051400Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T174900Z
+DTEND:20270303T175400Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T050700Z
+DTEND:20270304T051200Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175000Z
+DTEND:20270304T175500Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T050500Z
+DTEND:20270305T051000Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175200Z
+DTEND:20270305T175700Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050300Z
+DTEND:20270306T050800Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175400Z
+DTEND:20270306T175900Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050000Z
+DTEND:20270307T050500Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175600Z
+DTEND:20270307T180100Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T045800Z
+DTEND:20270308T050300Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T175700Z
+DTEND:20270308T180200Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T045600Z
+DTEND:20270309T050100Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-slough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T175900Z
+DTEND:20270309T180400Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/slough
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

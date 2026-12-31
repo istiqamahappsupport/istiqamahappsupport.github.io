@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Peterborough
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T055400Z
+DTEND:20270208T055900Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170300Z
+DTEND:20270208T170800Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T055200Z
+DTEND:20270209T055700Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T170500Z
+DTEND:20270209T171000Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T055000Z
+DTEND:20270210T055500Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T170700Z
+DTEND:20270210T171200Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T054800Z
+DTEND:20270211T055300Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T170800Z
+DTEND:20270211T171300Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T054600Z
+DTEND:20270212T055100Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171000Z
+DTEND:20270212T171500Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T054500Z
+DTEND:20270213T055000Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171200Z
+DTEND:20270213T171700Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T054300Z
+DTEND:20270214T054800Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T171400Z
+DTEND:20270214T171900Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T054100Z
+DTEND:20270215T054600Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T171600Z
+DTEND:20270215T172100Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T053900Z
+DTEND:20270216T054400Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T171800Z
+DTEND:20270216T172300Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T053700Z
+DTEND:20270217T054200Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172000Z
+DTEND:20270217T172500Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T053500Z
+DTEND:20270218T054000Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172200Z
+DTEND:20270218T172700Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T053300Z
+DTEND:20270219T053800Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T172400Z
+DTEND:20270219T172900Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T053100Z
+DTEND:20270220T053600Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T172600Z
+DTEND:20270220T173100Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T052900Z
+DTEND:20270221T053400Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T172700Z
+DTEND:20270221T173200Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T052700Z
+DTEND:20270222T053200Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T172900Z
+DTEND:20270222T173400Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T052500Z
+DTEND:20270223T053000Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173100Z
+DTEND:20270223T173600Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T052300Z
+DTEND:20270224T052800Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T173300Z
+DTEND:20270224T173800Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T052100Z
+DTEND:20270225T052600Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T173500Z
+DTEND:20270225T174000Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T051900Z
+DTEND:20270226T052400Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T173700Z
+DTEND:20270226T174200Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T051700Z
+DTEND:20270227T052200Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T173900Z
+DTEND:20270227T174400Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T051500Z
+DTEND:20270228T052000Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174100Z
+DTEND:20270228T174600Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T051300Z
+DTEND:20270301T051800Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T174200Z
+DTEND:20270301T174700Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T051000Z
+DTEND:20270302T051500Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T174400Z
+DTEND:20270302T174900Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T050800Z
+DTEND:20270303T051300Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T174600Z
+DTEND:20270303T175100Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T050600Z
+DTEND:20270304T051100Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T174800Z
+DTEND:20270304T175300Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T050400Z
+DTEND:20270305T050900Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175000Z
+DTEND:20270305T175500Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T050200Z
+DTEND:20270306T050700Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T175200Z
+DTEND:20270306T175700Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T050000Z
+DTEND:20270307T050500Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T175300Z
+DTEND:20270307T175800Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T045700Z
+DTEND:20270308T050200Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T175500Z
+DTEND:20270308T180000Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T045500Z
+DTEND:20270309T050000Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-peterborough@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T175700Z
+DTEND:20270309T180200Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/peterborough
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

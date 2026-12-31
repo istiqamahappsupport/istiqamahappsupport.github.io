@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Preston
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060700Z
+DTEND:20270208T061200Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T170900Z
+DTEND:20270208T171400Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T060500Z
+DTEND:20270209T061000Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171100Z
+DTEND:20270209T171600Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T060300Z
+DTEND:20270210T060800Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171300Z
+DTEND:20270210T171800Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T060100Z
+DTEND:20270211T060600Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171500Z
+DTEND:20270211T172000Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055900Z
+DTEND:20270212T060400Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171700Z
+DTEND:20270212T172200Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055700Z
+DTEND:20270213T060200Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T171900Z
+DTEND:20270213T172400Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055500Z
+DTEND:20270214T060000Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172100Z
+DTEND:20270214T172600Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T055300Z
+DTEND:20270215T055800Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172300Z
+DTEND:20270215T172800Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T055100Z
+DTEND:20270216T055600Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172500Z
+DTEND:20270216T173000Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T054900Z
+DTEND:20270217T055400Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172700Z
+DTEND:20270217T173200Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054700Z
+DTEND:20270218T055200Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T172900Z
+DTEND:20270218T173400Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054500Z
+DTEND:20270219T055000Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173100Z
+DTEND:20270219T173600Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054300Z
+DTEND:20270220T054800Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173300Z
+DTEND:20270220T173800Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T054100Z
+DTEND:20270221T054600Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173500Z
+DTEND:20270221T174000Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053900Z
+DTEND:20270222T054400Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173700Z
+DTEND:20270222T174200Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053700Z
+DTEND:20270223T054200Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T173900Z
+DTEND:20270223T174400Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053400Z
+DTEND:20270224T053900Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174100Z
+DTEND:20270224T174600Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T053200Z
+DTEND:20270225T053700Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174300Z
+DTEND:20270225T174800Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T053000Z
+DTEND:20270226T053500Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174500Z
+DTEND:20270226T175000Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052800Z
+DTEND:20270227T053300Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174700Z
+DTEND:20270227T175200Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052600Z
+DTEND:20270228T053100Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T174900Z
+DTEND:20270228T175400Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052400Z
+DTEND:20270301T052900Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T175100Z
+DTEND:20270301T175600Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T052100Z
+DTEND:20270302T052600Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175300Z
+DTEND:20270302T175800Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T051900Z
+DTEND:20270303T052400Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175500Z
+DTEND:20270303T180000Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051700Z
+DTEND:20270304T052200Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175600Z
+DTEND:20270304T180100Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051500Z
+DTEND:20270305T052000Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T175800Z
+DTEND:20270305T180300Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051200Z
+DTEND:20270306T051700Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T180000Z
+DTEND:20270306T180500Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T051000Z
+DTEND:20270307T051500Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180200Z
+DTEND:20270307T180700Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050800Z
+DTEND:20270308T051300Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180400Z
+DTEND:20270308T180900Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050500Z
+DTEND:20270309T051000Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-preston@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180600Z
+DTEND:20270309T181100Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/preston
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

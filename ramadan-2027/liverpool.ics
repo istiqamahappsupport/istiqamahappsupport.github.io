@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Istiqamah//Ramadan 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan 2027 Liverpool
+BEGIN:VEVENT
+UID:2027-02-08-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T060700Z
+DTEND:20270208T061200Z
+SUMMARY:Suhoor ends\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270208T171100Z
+DTEND:20270208T171600Z
+SUMMARY:Iftar\, day 1
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T060500Z
+DTEND:20270209T061000Z
+SUMMARY:Suhoor ends\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270209T171300Z
+DTEND:20270209T171800Z
+SUMMARY:Iftar\, day 2
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T060300Z
+DTEND:20270210T060800Z
+SUMMARY:Suhoor ends\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270210T171500Z
+DTEND:20270210T172000Z
+SUMMARY:Iftar\, day 3
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T060100Z
+DTEND:20270211T060600Z
+SUMMARY:Suhoor ends\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270211T171700Z
+DTEND:20270211T172200Z
+SUMMARY:Iftar\, day 4
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T055900Z
+DTEND:20270212T060400Z
+SUMMARY:Suhoor ends\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270212T171900Z
+DTEND:20270212T172400Z
+SUMMARY:Iftar\, day 5
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T055700Z
+DTEND:20270213T060200Z
+SUMMARY:Suhoor ends\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270213T172100Z
+DTEND:20270213T172600Z
+SUMMARY:Iftar\, day 6
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T055600Z
+DTEND:20270214T060100Z
+SUMMARY:Suhoor ends\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270214T172300Z
+DTEND:20270214T172800Z
+SUMMARY:Iftar\, day 7
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T055400Z
+DTEND:20270215T055900Z
+SUMMARY:Suhoor ends\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270215T172500Z
+DTEND:20270215T173000Z
+SUMMARY:Iftar\, day 8
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T055200Z
+DTEND:20270216T055700Z
+SUMMARY:Suhoor ends\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270216T172700Z
+DTEND:20270216T173200Z
+SUMMARY:Iftar\, day 9
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T055000Z
+DTEND:20270217T055500Z
+SUMMARY:Suhoor ends\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270217T172900Z
+DTEND:20270217T173400Z
+SUMMARY:Iftar\, day 10
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T054800Z
+DTEND:20270218T055300Z
+SUMMARY:Suhoor ends\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270218T173100Z
+DTEND:20270218T173600Z
+SUMMARY:Iftar\, day 11
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T054600Z
+DTEND:20270219T055100Z
+SUMMARY:Suhoor ends\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270219T173300Z
+DTEND:20270219T173800Z
+SUMMARY:Iftar\, day 12
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T054400Z
+DTEND:20270220T054900Z
+SUMMARY:Suhoor ends\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270220T173500Z
+DTEND:20270220T174000Z
+SUMMARY:Iftar\, day 13
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T054100Z
+DTEND:20270221T054600Z
+SUMMARY:Suhoor ends\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270221T173700Z
+DTEND:20270221T174200Z
+SUMMARY:Iftar\, day 14
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T053900Z
+DTEND:20270222T054400Z
+SUMMARY:Suhoor ends\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270222T173900Z
+DTEND:20270222T174400Z
+SUMMARY:Iftar\, day 15
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T053700Z
+DTEND:20270223T054200Z
+SUMMARY:Suhoor ends\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270223T174100Z
+DTEND:20270223T174600Z
+SUMMARY:Iftar\, day 16
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T053500Z
+DTEND:20270224T054000Z
+SUMMARY:Suhoor ends\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270224T174300Z
+DTEND:20270224T174800Z
+SUMMARY:Iftar\, day 17
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T053300Z
+DTEND:20270225T053800Z
+SUMMARY:Suhoor ends\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270225T174500Z
+DTEND:20270225T175000Z
+SUMMARY:Iftar\, day 18
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T053100Z
+DTEND:20270226T053600Z
+SUMMARY:Suhoor ends\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270226T174700Z
+DTEND:20270226T175200Z
+SUMMARY:Iftar\, day 19
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T052900Z
+DTEND:20270227T053400Z
+SUMMARY:Suhoor ends\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270227T174800Z
+DTEND:20270227T175300Z
+SUMMARY:Iftar\, day 20
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T052700Z
+DTEND:20270228T053200Z
+SUMMARY:Suhoor ends\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270228T175000Z
+DTEND:20270228T175500Z
+SUMMARY:Iftar\, day 21
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T052400Z
+DTEND:20270301T052900Z
+SUMMARY:Suhoor ends\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270301T175200Z
+DTEND:20270301T175700Z
+SUMMARY:Iftar\, day 22
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T052200Z
+DTEND:20270302T052700Z
+SUMMARY:Suhoor ends\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270302T175400Z
+DTEND:20270302T175900Z
+SUMMARY:Iftar\, day 23
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T052000Z
+DTEND:20270303T052500Z
+SUMMARY:Suhoor ends\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270303T175600Z
+DTEND:20270303T180100Z
+SUMMARY:Iftar\, day 24
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T051800Z
+DTEND:20270304T052300Z
+SUMMARY:Suhoor ends\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270304T175800Z
+DTEND:20270304T180300Z
+SUMMARY:Iftar\, day 25
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T051500Z
+DTEND:20270305T052000Z
+SUMMARY:Suhoor ends\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270305T180000Z
+DTEND:20270305T180500Z
+SUMMARY:Iftar\, day 26
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T051300Z
+DTEND:20270306T051800Z
+SUMMARY:Suhoor ends\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270306T180200Z
+DTEND:20270306T180700Z
+SUMMARY:Iftar\, day 27
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T051100Z
+DTEND:20270307T051600Z
+SUMMARY:Suhoor ends\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270307T180400Z
+DTEND:20270307T180900Z
+SUMMARY:Iftar\, day 28
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T050900Z
+DTEND:20270308T051400Z
+SUMMARY:Suhoor ends\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270308T180600Z
+DTEND:20270308T181100Z
+SUMMARY:Iftar\, day 29
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Suhoorends-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T050600Z
+DTEND:20270309T051100Z
+SUMMARY:Suhoor ends\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-Iftar-liverpool@istiqamah.xyz
+DTSTAMP:20261231T120000Z
+DTSTART:20270309T180700Z
+DTEND:20270309T181200Z
+SUMMARY:Iftar\, day 30 (only if your mosque fasts 30 days)
+DESCRIPTION:Moonsighting Committee method. Follow your mosque if it differs. https://istiqamah.xyz/ramadan-2027/liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
