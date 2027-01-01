@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-30",
+ "generated": "2027-01-01",
  "credits": {
   "arabic": "Quran text: Tanzil Project (tanzil.net), Creative Commons Attribution 3.0, shown unchanged.",
-  "english": "English: Rowwad Translation Center, via QuranEnc.com, version 1.0.19, shown unchanged."
+  "english": "English: Rowwad Translation Center, via QuranEnc.com, version 1.0.22, shown unchanged."
  },
  "days": [
   {
@@ -15,8 +15,8 @@
     "verse": 153,
     "ref": "Al-Baqara 2:153",
     "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
-    "english": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[67].",
-    "footnotes": "[67] Allah is with them; by guiding and supporting them."
+    "english": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+    "footnotes": "[1] Allah is with them; by guiding and supporting them."
    },
    "summary": "When life gets heavy, lean on two things: patience and prayer. You are never carrying it alone.",
    "cards": [
@@ -53,8 +53,8 @@
     "verse": 18,
     "ref": "Yusuf 12:18",
     "arabic": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا فَصَبْرٌ جَمِيلٌ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
-    "english": "They brought his shirt, stained with false blood[6]. He said, “Nay; rather your souls have enticed you to commit something. But I will bear it with beautiful patience. It is Allah’s help that I seek against what you claim.”",
-    "footnotes": "[6] They had stained Joseph's shirt with the blood of a lamb but had forgotten to tear it; a sure sign of their lying."
+    "english": "They brought his shirt, stained with false blood[1]. He said, “No, rather, your souls have enticed you to commit something. But I will bear it with beautiful patience. It is Allah’s help that I seek against what you claim.”",
+    "footnotes": "[1] They had stained Joseph's shirt with the blood of a lamb but had forgotten to tear it, a sure sign of their lying."
    },
    "summary": "Beautiful patience is feeling the pain fully, and still turning to Allah for help.",
    "cards": [
@@ -91,8 +91,8 @@
     "verse": 83,
     "ref": "Al-Anbiyaa 21:83",
     "arabic": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
-    "english": "And [remember] Job, when he cried out to his Lord, “I have been struck by adversity[36], and You are the Most Merciful of those who show mercy.”",
-    "footnotes": "[36] i.e., loss of health, wealth, and children."
+    "english": "And [remember] Job, when he cried out to his Lord, “I have been struck by adversity[1], and You are the Most Merciful of those who show mercy.”",
+    "footnotes": "[1] i.e., loss of health, wealth, and children."
    },
    "summary": "You can tell Allah exactly how much it hurts, and in the same breath remember His mercy.",
    "cards": [
@@ -129,7 +129,7 @@
     "verse": 156,
     "ref": "Al-Baqara 2:156",
     "arabic": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
-    "english": "Those when afflicted with a disaster, say, “We belong to Allah, and to Him we will return.”",
+    "english": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
     "footnotes": ""
    },
    "summary": "Everything we have belongs to Allah, and we are all on our way back to Him.",
@@ -167,8 +167,8 @@
     "verse": 5,
     "ref": "Ash-Sharh 94:5",
     "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
-    "english": "For indeed, with hardship comes ease[4],",
-    "footnotes": "[4] In Arabic grammar, if a definite noun is repeated, it is referring to the same thing. However, if an indefinite noun is repeated, it is referring to two different things. So here in this and the coming verse they refer to one hardship (a definite noun) and two eases (an indefinite noun), which manifests Allah's favors upon His servants even in times of hardships."
+    "english": "For indeed, with hardship comes ease[1],",
+    "footnotes": "[1] In Arabic grammar, if a definite noun is repeated, it is referring to the same thing. However, if an indefinite noun is repeated, it is referring to two different things. So here in this and the coming verse they refer to one hardship (a definite noun) and two eases (an indefinite noun), which manifests Allah’s favors upon His servants even in times of hardships."
    },
    "summary": "Hardship never comes alone: ease comes with it.",
    "cards": [
@@ -205,8 +205,8 @@
     "verse": 10,
     "ref": "Az-Zumar 39:10",
     "arabic": "قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ",
-    "english": "Say[7], “O My slaves who believe, fear your Lord. Those who do good in this world will have a good return, and Allah’s earth is spacious. Those who observe patience will be given their reward without measure.”",
-    "footnotes": "[7] Allah instructed the Prophet (ﷺ) to say on behalf of Him."
+    "english": "Say[1], “O My slaves who believe, fear your Lord. Those who do good in this world will have a good return, and Allah’s earth is spacious. Only those who are patient will be given their reward without measure.”",
+    "footnotes": "[1] Allah instructed the Prophet (ﷺ) to say on His behalf."
    },
    "summary": "The reward for patience has no limit.",
    "cards": [
@@ -320,8 +320,8 @@
     "verse": 12,
     "ref": "Luqman 31:12",
     "arabic": "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ",
-    "english": "Indeed, We endowed Luqmān[4] with wisdom, [saying], “Be grateful to Allah.” Whoever is grateful, it is only for his own good; and whoever is ungrateful, then Allah is Self-Sufficient, Praiseworthy.",
-    "footnotes": "[4] It is believed that Luqmān was a righteous and wise man during the time of Prophet David."
+    "english": "Indeed, We endowed Luqmān[1] with wisdom, [saying], “Be grateful to Allah.” Whoever is grateful, it is only for his own good; and whoever is ungrateful, then Allah is Self-Sufficient, Praiseworthy.",
+    "footnotes": "[1] It is believed that Luqmān was a righteous and wise man during the time of Prophet David."
    },
    "summary": "Wisdom starts with gratitude, and gratitude only ever benefits the one who is grateful.",
    "cards": [
@@ -358,8 +358,8 @@
     "verse": 152,
     "ref": "Al-Baqara 2:152",
     "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
-    "english": "Therefore remember Me; I will remember you[66]. Be grateful to Me, and do not be ungrateful.",
-    "footnotes": "[66] Remember Me (by praying, glorifying, etc), and I will remember you (by remembering you and bestowing countless favors on you). Allah says in a Qudsi Hadith: \"...If he remembers Me in himself, I remember him in Myself; and if he remembers Me in a group, I remember him in a group better than them...\" [Al-Bukhāri and Muslim]"
+    "english": "Therefore remember Me; I will remember you[1]. Be grateful to Me, and do not be ungrateful.",
+    "footnotes": "[1] Remember Me (by praying, glorifying, etc), and I will remember you (by remembering you and bestowing countless favors on you). Allah says in a Qudsi Hadith: \"...If he remembers Me in himself, I remember him in Myself; and if he remembers Me in a group, I remember him in a group better than them...\" [Al-Bukhārī and Muslim]"
    },
    "summary": "Remember Allah and He remembers you. Thank Him and do not be ungrateful.",
    "cards": [
@@ -435,8 +435,8 @@
     "verse": 40,
     "ref": "An-Naml 27:40",
     "arabic": "قَالَ ٱلَّذِى عِندَهُۥ عِلْمٌ مِّنَ ٱلْكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ فَلَمَّا رَءَاهُ مُسْتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ",
-    "english": "But the one who had some knowledge of the scripture[10] said, “I will bring it to you in the blink of your eye.” When he saw it placed before him, he said, “This is a favor of my Lord, to test me whether I will be grateful or ungrateful. Whoever is grateful, it is only for his own good; and whoever is ungrateful, then my Lord is Self-Sufficient, Most Generous.”",
-    "footnotes": "[10] i.e., A man of righteousness and knowledge of the scripture who also knew Allah's Magnificent Name (Al-’Ism Al-‘Azam), by Which if supplication was made would be answered."
+    "english": "But the one who had some knowledge of the scripture[1] said, “I will bring it to you in the blink of your eye.” When he saw it placed before him, he said, “This is a favor of my Lord, to test me whether I will be grateful or ungrateful. Whoever is grateful, it is only for his own good; and whoever is ungrateful, then my Lord is Self-Sufficient, Most Generous.”",
+    "footnotes": "[1] i.e., A man of righteousness and knowledge of the scripture who also knew Allah’s Magnificent Name (al-Ism al-A‘ẓam), by Which if supplication was made would be answered."
    },
    "summary": "Every blessing is also a test: will I be grateful or ungrateful?",
    "cards": [
@@ -473,8 +473,8 @@
     "verse": 13,
     "ref": "Ar-Rahmaan 55:13",
     "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
-    "english": "Then which of the favors of your Lord will you[3] deny?",
-    "footnotes": "[3] i.e., men and jinn."
+    "english": "Then which of the favors of your Lord will you[1] deny?",
+    "footnotes": "[1] i.e., men and jinn."
    },
    "summary": "Which of your Lord's favours will you deny?",
    "cards": [
@@ -511,14 +511,14 @@
     "verse": 15,
     "ref": "Al-Ahqaf 46:15",
     "arabic": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا حَمَلَتْهُ أُمُّهُۥ كُرْهًا وَوَضَعَتْهُ كُرْهًا وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْرًا حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
-    "english": "We have enjoined upon man kindness to his parents. His mother bore him in hardship and gave birth to him in hardship, and his bearing and weaning take thirty months, until when he reaches full maturity and reaches forty years, he says, “My Lord, inspire me to be grateful to Your favors which You blessed me and my parents with, and to do righteous deeds that will make You pleased; and make my offspring righteous. Indeed, I repent to you, and I am one of the Muslims [submitting to You].”",
+    "english": "We have enjoined upon man kindness to his parents. His mother bore him in hardship and gave birth to him in hardship, and his bearing and weaning take thirty months, until when he reaches full maturity and reaches forty years, he says, “My Lord, inspire me to be grateful for Your favors which You blessed me and my parents with, and to do righteous deeds that will make You pleased; and make my offspring righteous. Indeed, I repent to You, and I am one of the Muslims [submitting to You].”",
     "footnotes": ""
    },
    "summary": "Gratitude to Allah includes gratitude for the parents He gave us.",
    "cards": [
     "Allah reminds us that a mother carried her child in hardship and gave birth in hardship (46:15).",
     "In Surah Luqman, Allah joins the two: \"Be grateful to Me and to your parents\" (31:14).",
-    "When a person reaches forty, the Quran gives them a du'a to make: \"My Lord, inspire me to be grateful to Your favors which You blessed me and my parents with\" (46:15).",
+    "When a person reaches forty, the Quran gives them a du'a to make: \"My Lord, inspire me to be grateful for Your favors which You blessed me and my parents with\" (46:15).",
     "This week you met people of gratitude: Sulayman with the ant and the throne, Luqman, the Prophet ﷺ at night, and the man who had been blind.",
     "Gratitude was never only words for them. It showed in how they used what they were given."
    ],
@@ -588,8 +588,8 @@
     "verse": 69,
     "ref": "Al-Anbiyaa 21:69",
     "arabic": "قُلْنَا يَٰنَارُ كُونِى بَرْدًا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
-    "english": "We said, “O fire, be cool and safe for Abraham.”[26]",
-    "footnotes": "[26] It is reported in an authentic Hadīth that Abraham said, while being thrown into the fire, “Allah is sufficient for us and He is the best Protector.”"
+    "english": "We said, “O fire, be cool and safe for Abraham.”[1]",
+    "footnotes": "[1] It is reported in an authentic Hadīth that Abraham said, while being thrown into the fire, “Allah is sufficient for us and He is the best Protector.”"
    },
    "summary": "No fire is hot unless Allah allows it to be.",
    "cards": [
@@ -632,8 +632,8 @@
     "verse": 40,
     "ref": "At-Tawba 9:40",
     "arabic": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
-    "english": "If you do not support the Prophet, Allah has already supported him when the disbelievers forced him out; when he was second of the two[38] in the cave – saying to his companion, “Do not grieve; Allah is with us.” Thereupon Allah sent down His tranquility upon him, supported him with soldiers that you did not see[39], and rendered the word of the disbelievers[40] the lowest, whereas the Word of Allah[41] is supreme. And Allah is All-Mighty, All-Wise.",
-    "footnotes": "[38] The second was his companion, Abu Bakr.\n [39] Angels came to the Prophet’s aid in the small cave.\n [40] i.e., their claims and slogans of disbelief.\n [41] i.e., \"La ilaha illa Allah\" (There is no true deity except Allah)."
+    "english": "If you do not support the Prophet, Allah has already supported him when the disbelievers forced him out; when he was second of the two[1] in the cave – when he said to his companion, “Do not grieve; Allah is with us.” Thereupon Allah sent down His tranquility upon him, supported him with soldiers that you did not see[2], and rendered the word of the disbelievers[3] the lowest, whereas the Word of Allah[4] is supreme. And Allah is All-Mighty, All-Wise.",
+    "footnotes": "[1] i.e., one of two, the other being his companion, Abu Bakr.\n [2] Angels came to the Prophet’s aid in the small cave.\n [3] i.e., their claims and slogans of disbelief.\n [4] i.e., \"La ilaha illa Allah\" (There is no true deity except Allah)."
    },
    "summary": "Do not grieve. Allah is with us.",
    "cards": [
@@ -752,8 +752,8 @@
     "verse": 6,
     "ref": "Hud 11:6",
     "arabic": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا كُلٌّ فِى كِتَٰبٍ مُّبِينٍ",
-    "english": "There is no moving creature on earth but upon Allah is its provision. He knows its place of dwelling and its place of rest[4]; everything is [written] in a clear Record.",
-    "footnotes": "[4] Before birth and after death."
+    "english": "There is no moving creature on earth but upon Allah is its provision. He knows its place of dwelling and its place of rest[1]; everything is [written] in a clear Record.",
+    "footnotes": "[1] Before birth and after death."
    },
    "summary": "Every living creature's provision is with Allah, and He knows exactly where you are.",
    "cards": [
@@ -796,8 +796,8 @@
     "verse": 159,
     "ref": "Aal-i-Imraan 3:159",
     "arabic": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
-    "english": "It is by Allah’s mercy that you [O Prophet] became lenient to them[74]. If you had been harsh and hard-hearted, they would have dispersed from you. So pardon them, seek forgiveness for them, and consult them in important matters[75]. But once you have made a decision, put your trust in Allah, for Allah loves those who put their trust in Him.",
-    "footnotes": "[74] In the Battle of Uhud, the Prophet (ﷺ) was made to show leniency to the believers who disobeyed his commands.\n [75] The principle of shūra (consultation) is a cornerstone and one of the greatest traits of the Islamic community."
+    "english": "It is by Allah’s mercy that you [O Prophet] became lenient to them[1]. If you had been harsh and hard-hearted, they would have dispersed from you. So pardon them, seek forgiveness for them, and consult them in important matters[2]. But once you have made a decision, put your trust in Allah, for Allah loves those who put their trust in Him.",
+    "footnotes": "[1] In the Battle of Uhud, the Prophet (ﷺ) was made to show leniency to the believers who disobeyed his commands.\n [2] The principle of shūra (consultation) is a cornerstone and one of the greatest traits of the Islamic community."
    },
    "summary": "Allah loves those who put their trust in Him.",
    "cards": [
@@ -840,8 +840,8 @@
     "verse": 119,
     "ref": "At-Tawba 9:119",
     "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَكُونُوا۟ مَعَ ٱلصَّٰدِقِينَ",
-    "english": "O you who believe, fear Allah and be with those who are truthful[87].",
-    "footnotes": "[87] The Prophet (ﷺ) said: “...A man speaks the truth and heeds it until he is recorded with Allah as an affirmer of the truth (siddīq)...” [Al-Bukhārī: 6094, Muslim: 2607]"
+    "english": "O you who believe, fear Allah and be with those who are truthful[1].",
+    "footnotes": "[1] The Prophet (ﷺ) said: “...A man speaks the truth and heeds it until he is recorded with Allah as an affirmer of the truth (siddīq)...” [Al-Bukhārī: 6094, Muslim: 2607]"
    },
    "summary": "Be with the truthful, even when the truth costs you.",
    "cards": [
@@ -922,7 +922,7 @@
     "verse": 51,
     "ref": "Yusuf 12:51",
     "arabic": "قَالَ مَا خَطْبُكُنَّ إِذْ رَٰوَدتُّنَّ يُوسُفَ عَن نَّفْسِهِۦ قُلْنَ حَٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ أَنَا۠ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ وَإِنَّهُۥ لَمِنَ ٱلصَّٰدِقِينَ",
-    "english": "The king said, “What happened when you [O women] tried to seduce Joseph?” They said, “Allah forbid; we know nothing bad about him.” The chief minister’s wife said, “Now the truth has come to light. It was I who tried to seduce him, and he is surely the truthful.",
+    "english": "The King said, “What happened when you [O women] tried to seduce Joseph?” They said, “Allah forbid; we know nothing bad about him.” The chief minister’s wife said, “Now the truth has come to light. It was I who tried to seduce him, and he is surely among the truthful.",
     "footnotes": ""
    },
    "summary": "Truth can be hidden for years, but Allah brings it out.",
@@ -930,7 +930,7 @@
     "Prophet Yusuf spent years in prison for something he had not done.",
     "When the king finally sent for him, Yusuf did not rush out. He asked that the case of the women be looked into first, so his name would be cleared (12:50).",
     "The king questioned the women. They said: \"Allah forbid; we know nothing bad about him\" (12:51).",
-    "Then the chief minister's wife confessed: \"Now the truth has come to light. It was I who tried to seduce him, and he is surely the truthful\" (12:51).",
+    "Then the chief minister's wife confessed: \"Now the truth has come to light. It was I who tried to seduce him, and he is surely among the truthful\" (12:51).",
     "Yusuf cared more about being known as honest than about leaving prison one day sooner."
    ],
    "sources": [
@@ -999,7 +999,7 @@
     "verse": 283,
     "ref": "Al-Baqara 2:283",
     "arabic": "وَإِن كُنتُمْ عَلَىٰ سَفَرٍ وَلَمْ تَجِدُوا۟ كَاتِبًا فَرِهَٰنٌ مَّقْبُوضَةٌ فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ وَلَا تَكْتُمُوا۟ ٱلشَّهَٰدَةَ وَمَن يَكْتُمْهَا فَإِنَّهُۥٓ ءَاثِمٌ قَلْبُهُۥ وَٱللَّهُ بِمَا تَعْمَلُونَ عَلِيمٌ",
-    "english": "If you are on a journey and find no scribe, then something should be taken as collateral. But if you trust one another, then the debtor should fulfill his trust, and let him fear Allah, his Lord. Do not conceal the testimony, for anyone who conceals it has a sinful heart, and Allah is All-Knowing of what you do.",
+    "english": "If you are on a journey and find no scribe, then collateral should be taken. But if you trust one another, then the debtor should fulfill his trust, and let him fear Allah, his Lord. Do not conceal the testimony, for anyone who conceals it has a sinful heart, and Allah is All-Knowing of what you do.",
     "footnotes": ""
    },
    "summary": "Fulfil your trust, and let Allah be your witness.",
@@ -1118,8 +1118,8 @@
     "verse": 7,
     "ref": "Az-Zalzala 99:7",
     "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
-    "english": "So whoever does an atom’s weight[4] of good will see it,",
-    "footnotes": "[4] Or a small ant’s weight."
+    "english": "So whoever does an atom’s weight[1] of good will see it,",
+    "footnotes": "[1] Or a small ant’s weight."
    },
    "summary": "No kindness is too small for Allah to see.",
    "cards": [
@@ -1157,8 +1157,8 @@
     "verse": 128,
     "ref": "At-Tawba 9:128",
     "arabic": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
-    "english": "There has come to you a Messenger from among yourselves; he is grieved by your suffering, and is concerned for you, and is gracious and merciful towards the believers[93].",
-    "footnotes": "[93] The Messenger (ﷺ) was keen on guiding people and teaching them all that is good, particularly the believers."
+    "english": "There has come to you a Messenger from among yourselves; he is grieved by your suffering, and is concerned for you, and is gracious and merciful towards the believers[1].",
+    "footnotes": "[1] The Messenger (ﷺ) was keen on guiding people and teaching them all that is good, particularly the believers."
    },
    "summary": "The Prophet ﷺ felt other people's worries as if they were his own.",
    "cards": [
@@ -1196,7 +1196,7 @@
     "verse": 34,
     "ref": "Fussilat 41:34",
     "arabic": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
-    "english": "Good and evil are not equal. Repel evil with what is good; the one whom you have enmity with will become as if he were a close friend.",
+    "english": "Good and evil are not equal. Repel [evil] with what is best; the one with whom you have enmity will become as if he were a close friend.",
     "footnotes": ""
    },
    "summary": "Answer a mistake with gentleness, and hearts can change.",
@@ -1273,8 +1273,8 @@
     "verse": 24,
     "ref": "Al-Qasas 28:24",
     "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
-    "english": "So he watered [their flocks] for them, then he turned to the shade and said, “My Lord, I am desperately in need of whatever good You may send down to me[11].”",
-    "footnotes": "[11] Moses left Egypt having nothing until he arrived in Midian. As soon as he sought Allah's help, Allah gave him a wife, a livelihood, and a home."
+    "english": "So he watered [their flocks] for them, then he turned to the shade and said, “My Lord, I am desperately in need of whatever good You may send down to me[1].”",
+    "footnotes": "[1] Moses left Egypt having nothing until he arrived in Midian. As soon as he sought Allah’s help, Allah gave him a wife, a livelihood, and a home."
    },
    "summary": "Help others even when you need help yourself.",
    "cards": [
@@ -1311,8 +1311,8 @@
     "verse": 56,
     "ref": "Al-A'raaf 7:56",
     "arabic": "وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا وَٱدْعُوهُ خَوْفًا وَطَمَعًا إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ",
-    "english": "Do not spread corruption on earth after it has been set aright, but call upon Him with fear and hope[20]. Indeed, the mercy of Allah is close to those who do good.",
-    "footnotes": "[20] i.e., not to be too sure of oneself while supplicating, gloating over good deeds, or despairing of His Mercy."
+    "english": "Do not spread corruption on earth after it has been set aright, but call upon Him with fear and hope[1]. Indeed, the mercy of Allah is close to those who do good.",
+    "footnotes": "[1] i.e., not to be too sure of oneself while supplicating, gloating over good deeds, or despairing of His Mercy."
    },
    "summary": "A good deed doesn't have to be seen, or take more than a moment.",
    "cards": [
@@ -1350,8 +1350,8 @@
     "verse": 156,
     "ref": "Al-A'raaf 7:156",
     "arabic": "وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
-    "english": "Ordain for us good in this life and in the Hereafter, for We have turned to You in repentance.” Allah said, “As for my punishment, I will afflict with it whom I will[56], but My mercy encompasses everything; I will ordain it for those who fear Me, and give zakah, and those who believe in Our verses[57],",
-    "footnotes": "[56] Among those who deserve punishment.\n [57] Three conditions are necessary for earning Allah’s Mercy: 1. Being Mindful of Him. 2. Giving out zakah. 3. Believing in Allah’s verses and signs."
+    "english": "Ordain for us good in this life and in the Hereafter, for we have turned to You in repentance.” Allah said, “As for My punishment, I will afflict with it whom I will[1], but My mercy encompasses everything; I will ordain it for those who fear Me, and give zakah, and those who believe in Our verses[2],",
+    "footnotes": "[1] Among those who deserve punishment.\n [2] Three conditions are necessary for earning Allah’s Mercy: 1. Being mindful of Him. 2. Giving out zakah. 3. Believing in Allah’s verses and signs."
    },
    "summary": "All the love you have ever seen is only a small part of the mercy Allah made.",
    "cards": [
@@ -1437,8 +1437,8 @@
     "verse": 53,
     "ref": "Az-Zumar 39:53",
     "arabic": "قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
-    "english": "Say [Allah says], “O My slaves who have transgressed against themselves, do not despair of Allah’s mercy, for indeed Allah forgives all sins[15]. He is indeed the All-Forgiving, the Most Merciful.",
-    "footnotes": "[15] It is for those who repent and correct themselves, no matter how big the sins are. The only unforgivable sin in Islam is dying in disbelief in Allah or associating others with Him. See 4:48. The Prophet (ﷺ) reports that Allah Almighty says, \"O children of Adam! As long as you call upon Me, putting your hope in Me, I will forgive you for what you have done, and I will not mind. O children of Adam! If your sins were to reach the clouds of the sky and then you sought My forgiveness, I would forgive you. O children of Adam! If you were to come to Me with sins filling the whole world and then you came to Me without associating partners with Me, I would certainly match your sins with forgiveness.\" [At-Tirmidhi]"
+    "english": "Say [Allah says], “O My slaves who have transgressed against themselves, do not despair of Allah’s mercy, for indeed Allah forgives all sins[1]. He is indeed the All-Forgiving, the Most Merciful.",
+    "footnotes": "[1] It is for those who repent and correct themselves, no matter how big the sins are. The only unforgivable sin in Islam is dying in disbelief in Allah or associating others with Him. See 4:48. The Prophet (ﷺ) reports that Allah Almighty says, \"O children of Adam! As long as you call upon Me, putting your hope in Me, I will forgive you for what you have done, and I will not mind. O children of Adam! If your sins were to reach the clouds of the sky and then you sought My forgiveness, I would forgive you. O children of Adam! If you were to come to Me with sins filling the whole world and then you came to Me without associating partners with Me, I would certainly match your sins with forgiveness.\" [At-Tirmidhī]"
    },
    "summary": "No one is too far gone to turn back to Allah.",
    "cards": [
@@ -1518,7 +1518,7 @@
     "verse": 110,
     "ref": "An-Nisaa 4:110",
     "arabic": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا",
-    "english": "Whoever commits evil or wrongs himself, then seeks Allah’s forgiveness will find Allah All-Forgiving, Most Merciful.",
+    "english": "Whoever commits evil or wrongs himself, then seeks Allah’s forgiveness, will find Allah All-Forgiving, Most Merciful.",
     "footnotes": ""
    },
    "summary": "Allah is more merciful to you than your own mother.",
@@ -1557,8 +1557,8 @@
     "verse": 135,
     "ref": "Aal-i-Imraan 3:135",
     "arabic": "وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ",
-    "english": "And those who, when they commit a shameful act or wrong themselves, remember Allah and seek forgiveness for their sins[60] – who can forgive sins except Allah? – and they do not persist in what they did knowingly.",
-    "footnotes": "[60] Abu Bakr (رضي الله عنه) reported that the Prophet (ﷺ) said: “There is no Muslim who commits a sin, then performs ablution, prays two rak‘ahs and asks Allah for forgiveness without Allah forgiving him”. [Abū Dāwūd: 1521, al-Tirmidhī: 406, Ibn Mājah: 1395]"
+    "english": "And those who, when they commit a shameful act or wrong themselves, remember Allah and seek forgiveness for their sins[1] – who can forgive sins except Allah? – and they do not knowingly persist in what they have done.",
+    "footnotes": "[1] Abu Bakr (رضي الله عنه) reported that the Prophet (ﷺ) said: “There is no Muslim who commits a sin, then performs ablution, prays two rak‘ahs and asks Allah for forgiveness without Allah forgiving him”. [Abu Dāwūd: 1521, At-Tirmidhī: 406, Ibn Mājah: 1395]"
    },
    "summary": "Allah is more pleased when you come back than you can imagine.",
    "cards": [
@@ -1595,8 +1595,8 @@
     "verse": 22,
     "ref": "An-Noor 24:22",
     "arabic": "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَٰكِينَ وَٱلْمُهَٰجِرِينَ فِى سَبِيلِ ٱللَّهِ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
-    "english": "The people of virtue and affluence among you should not swear to withhold their aid from their relatives, the needy and the emigrants in the cause of Allah. Let them pardon and overlook. Do you not like to be forgiven by Allah? For Allah is All-Forgiving, Most Merciful[13].",
-    "footnotes": "[13] Abu Bakr As-Siddīq, ‘Ā’ishah’s father, swore to stop his financial help to his poor cousin, Mistah ibn Athāthah, for he took part in the rumors against ‘Ā’ishah. When this verse was revealed, Abu Bakr resumed his assistance to him."
+    "english": "The people of virtue and affluence among you should not swear to withhold their aid from their relatives, the needy and the emigrants in the cause of Allah. Let them pardon and overlook. Do you not like to be forgiven by Allah? For Allah is All-Forgiving, Most Merciful[1].",
+    "footnotes": "[1] Abu Bakr As-Siddīq, ‘Ā’ishah’s father, swore to stop his financial help to his poor cousin, Mistah ibn Athāthah, for he took part in the rumors against ‘Ā’ishah. When this verse was revealed, Abu Bakr resumed his assistance to him."
    },
    "summary": "If you hope Allah will forgive you, forgive others.",
    "cards": [
@@ -1676,8 +1676,8 @@
     "verse": 87,
     "ref": "Al-Anbiyaa 21:87",
     "arabic": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
-    "english": "And [remember] the Man of the Whale [i.e., Jonah] when he departed in anger[38], thinking that We would not take him to task. Then he cried out in the depths of darkness[39], “None has the right to be worshiped except You. Glory be to You! I have certainly done wrong”.",
-    "footnotes": "[38] Due to the disbelief of his people.\n [39] The darkness of the night, the sea, and the whale's belly."
+    "english": "And [remember] the Man of the Whale [i.e., Jonah] when he departed in anger[1], thinking that We would not take him to task. Then he cried out in the depths of darkness[2], “None has the right to be worshiped except You. Glory be to You! I have certainly done wrong.”",
+    "footnotes": "[1] Due to the disbelief of his people.\n [2] The darkness of the night, the sea, and the whale's belly."
    },
    "summary": "There is no place so dark that Allah cannot hear you.",
    "cards": [
@@ -1720,8 +1720,8 @@
     "verse": 4,
     "ref": "Maryam 19:4",
     "arabic": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
-    "english": "He said, “My Lord, my bones have grown feeble, and gray hair has spread across my head,[2] yet never have I been disappointed in my prayer to You, my Lord.",
-    "footnotes": "[2] Lit., \"ignited.\" The spread of white hair across the head is likened to igniting of fire in the bush."
+    "english": "He said, “My Lord, my bones have grown feeble, and gray hair has spread across my head[1], yet never have I been disappointed in my prayer to You, my Lord.",
+    "footnotes": "[1] Lit., \"ignited.\" The spread of white hair across the head is likened to igniting of fire in the bush."
    },
    "summary": "You are never too late to ask, and never too old to hope.",
    "cards": [
@@ -1758,8 +1758,8 @@
     "verse": 35,
     "ref": "Al-Maaida 5:35",
     "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَٱبْتَغُوٓا۟ إِلَيْهِ ٱلْوَسِيلَةَ وَجَٰهِدُوا۟ فِى سَبِيلِهِۦ لَعَلَّكُمْ تُفْلِحُونَ",
-    "english": "O you who believe, fear Allah and seek the means of nearness to Him[33], and struggle in His way, so that you may succeed.",
-    "footnotes": "[33] By doing what pleases Allah Almighty."
+    "english": "O you who believe, fear Allah and seek the means of nearness to Him[1], and struggle in His way, so that you may succeed.",
+    "footnotes": "[1] By doing what pleases Allah Almighty."
    },
    "summary": "What you do sincerely, when no one is looking, is never lost.",
    "cards": [
@@ -1835,8 +1835,8 @@
     "verse": 186,
     "ref": "Al-Baqara 2:186",
     "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-    "english": "When My slaves ask you concerning Me, I am indeed near[83]. I respond to the call of the supplicant when he calls upon Me; so they should respond to Me and believe in Me, so that they may be guided.",
-    "footnotes": "[83] Allah’s nearness means that one does not need to raise his voice or to ask for intercession in order that his prayers be answered."
+    "english": "When My slaves ask you concerning Me, I am indeed near[1]. I respond to the call of the supplicant when he calls upon Me; so they should respond to Me and believe in Me, so that they may be guided.",
+    "footnotes": "[1] Allah’s nearness means that one does not need to raise his voice or to ask for intercession in order that his prayers be answered."
    },
    "summary": "You don't have to shout. Allah is already close.",
    "cards": [
@@ -1874,8 +1874,8 @@
     "verse": 18,
     "ref": "Adh-Dhaariyat 51:18",
     "arabic": "وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ",
-    "english": "and before dawn they would seek forgiveness[5],",
-    "footnotes": "[5] Supererogatory prayers and supplications are recommended before dawn."
+    "english": "and before dawn they would seek forgiveness[1],",
+    "footnotes": "[1] Supererogatory prayers and supplications are recommended before dawn."
    },
    "summary": "There is a quiet time in the night when Allah asks who is calling Him.",
    "cards": [
@@ -1952,8 +1952,8 @@
     "verse": 9,
     "ref": "Al-Hashr 59:9",
     "arabic": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةً مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
-    "english": "As for those who were settled in the city [of Madinah][10] and embraced Islam before them, they love those who migrated to them and find no covetous desire in their hearts for what they were given. Rather they give them preference over themselves even though they may be in dire need. Whoever is protected from the covetousness of their souls, it is they who are successful.",
-    "footnotes": "[10] Referring to the dwellers of Madinah, Ansār (the Helpers) who helped the believers and the Islamic cause since the inception of the Prophet’s mission."
+    "english": "As for those who were settled in the city [of Madinah][1] and embraced Islam before them, they love those who migrated to them and find no covetous desire in their hearts for what they were given. Rather they give them preference over themselves even though they may be in dire need. Whoever is protected from the covetousness of their souls, it is they who are successful.",
+    "footnotes": "[1] Referring to the dwellers of Madinah, the Ansār (the Helpers), who embraced Islam and supported the believers and the Islamic cause even before the Prophet’s (ﷺ) emigration to Madinah."
    },
    "summary": "The best giving is often from what you need yourself.",
    "cards": [
@@ -1996,8 +1996,8 @@
     "verse": 92,
     "ref": "Aal-i-Imraan 3:92",
     "arabic": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
-    "english": "You will never attain righteousness[40] until you spend in charity from what you love. Whatever you spend, Allah is All-Knowing of it.",
-    "footnotes": "[40] \"Al-Birr\" is sincere piety which leads to the great bounty and Paradise."
+    "english": "You will never attain righteousness[1] until you spend in charity from what you love. Whatever you spend, Allah is All-Knowing of it.",
+    "footnotes": "[1] \"Al-Birr\" is sincere piety which leads to the great bounty and Paradise."
    },
    "summary": "Give from what you love, not only from what you don't need.",
    "cards": [
@@ -2040,8 +2040,8 @@
     "verse": 8,
     "ref": "Al-Insaan 76:8",
     "arabic": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
-    "english": "and they give food, despite their love for it[4], to the needy, the orphans, and the captives,",
-    "footnotes": "[4] Or \"out of love for Him (Allah)\"."
+    "english": "and they give food, despite their love for it[1], to the needy, the orphans, and the captives,",
+    "footnotes": "[1] Or \"out of love for Him (Allah)\"."
    },
    "summary": "You don't need a lot to be generous. One date was enough.",
    "cards": [
@@ -2156,8 +2156,8 @@
     "verse": 32,
     "ref": "Al-Qalam 68:32",
     "arabic": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
-    "english": "Our Lord may give us something better than this. We certainly turn to our Lord in hope[7].”",
-    "footnotes": "[7] Of His forgiveness and bounty."
+    "english": "Our Lord may give us something better than this. We certainly turn to our Lord in hope[1].”",
+    "footnotes": "[1] Of His forgiveness and bounty."
    },
    "summary": "Holding on too tightly can cost more than giving.",
    "cards": [
@@ -2194,7 +2194,7 @@
     "verse": 261,
     "ref": "Al-Baqara 2:261",
     "arabic": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنۢبُلَةٍ مِّا۟ئَةُ حَبَّةٍ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
-    "english": "The likeness of those who spend their wealth in the way of Allah is like a grain that sprouts seven ears, each ear bearing a hundred grains. And Allah gives multiple [rewards] for whom He wills. And Allah is All-Encompassing, All-Knowing.",
+    "english": "The likeness of those who spend their wealth in the way of Allah is like a grain that sprouts seven ears, each ear bearing a hundred grains. And Allah multiplies [the reward] for whom He wills. And Allah is All-Encompassing, All-Knowing.",
     "footnotes": ""
    },
    "summary": "Allah can grow a small gift into more than you will ever see.",
