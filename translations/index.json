@@ -1,0 +1,283 @@
+[
+ {
+  "code": "sq",
+  "key": "albanian_rwwad",
+  "name": "Albanian",
+  "own": "Shqip",
+  "title": "Albanian Translation - Rowwad Translation Center",
+  "version": "1.0.5",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "am",
+  "key": "amharic_zain",
+  "name": "Amharic",
+  "own": "አማርኛ",
+  "title": "Amharic Translation - Africa Academy",
+  "version": "1.0.4",
+  "mb": 0.3
+ },
+ {
+  "code": "az",
+  "key": "azeri_musayev",
+  "name": "Azerbaijani",
+  "own": "Azərbaycanca",
+  "title": "Azerbaijani Translation - Ali Khan Musayev",
+  "version": "1.0.4",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "bn",
+  "key": "bengali_rwwad",
+  "name": "Bengali",
+  "own": "বাংলা",
+  "title": "Bengali Translation - Rowwad Translation Center",
+  "version": "1.1.4",
+  "mb": 0.5
+ },
+ {
+  "code": "bs",
+  "key": "bosnian_rwwad",
+  "name": "Bosnian",
+  "own": "Bosanski",
+  "title": "Bosnian Translation - Rowwad Translation Centre",
+  "version": "2.0.4",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "zh",
+  "key": "chinese_suliman",
+  "name": "Chinese",
+  "own": "中文",
+  "title": "Chinese Translation - Muhammad Suleiman",
+  "version": "1.0.8",
+  "mb": 0.3
+ },
+ {
+  "code": "nl",
+  "key": "dutch_center",
+  "name": "Dutch",
+  "own": "Nederlands",
+  "title": "Dutch Translation - Rowwad Translation Center",
+  "version": "2.0.10",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "tl",
+  "key": "tagalog_rwwad",
+  "name": "Filipino",
+  "own": "Tagalog",
+  "title": "Filipino Translation (Tagalog) - Rowwad Translation Center",
+  "version": "1.1.4",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "fr",
+  "key": "french_rashid",
+  "name": "French",
+  "own": "Français",
+  "title": "French Translation - Rachid Maach",
+  "version": "1.0.6",
+  "mb": 0.4,
+  "serif": true
+ },
+ {
+  "code": "de",
+  "key": "german_rwwad",
+  "name": "German",
+  "own": "Deutsch",
+  "title": "German Translation - Rowwad Translation Center",
+  "version": "1.0.16",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "ha",
+  "key": "hausa_gummi",
+  "name": "Hausa",
+  "own": "Hausa",
+  "title": "Hausa Translation - Abu Bakr Jumi",
+  "version": "1.2.3",
+  "mb": 0.4
+ },
+ {
+  "code": "hi",
+  "key": "hindi_omari",
+  "name": "Hindi",
+  "own": "हिन्दी",
+  "title": "Hindi Translation - Azizul Haq Al-Omari",
+  "version": "1.1.5",
+  "mb": 0.6
+ },
+ {
+  "code": "id",
+  "key": "indonesian_affairs",
+  "name": "Indonesian",
+  "own": "Bahasa Indonesia",
+  "title": "Indonesian Translation - Ministry of Religious Affairs",
+  "version": "1.0.1",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "ku",
+  "key": "kurdish_bamoki",
+  "name": "Kurdish",
+  "own": "کوردی",
+  "title": "Kurdish Translation - Muhammad Salih Bamoki",
+  "version": "1.1.1",
+  "mb": 0.4,
+  "rtl": true
+ },
+ {
+  "code": "ml",
+  "key": "malayalam_kunhi",
+  "name": "Malayalam",
+  "own": "മലയാളം",
+  "title": "Malayalam Translation - Abdul Hamid Haidar and Kunhi Muhammad",
+  "version": "1.0.3",
+  "mb": 0.6,
+  "round": true
+ },
+ {
+  "code": "ps",
+  "key": "pashto_rwwad",
+  "name": "Pashto",
+  "own": "پښتو",
+  "title": "Pashto Translation - Rowwad Translation Center",
+  "version": "1.0.1",
+  "mb": 0.3,
+  "rtl": true
+ },
+ {
+  "code": "fa",
+  "key": "persian_ih",
+  "name": "Persian",
+  "own": "فارسی",
+  "title": "Persian Translation - Rowwad Translation Center",
+  "version": "1.1.3",
+  "mb": 0.4,
+  "rtl": true
+ },
+ {
+  "code": "pt",
+  "key": "portuguese_nasr",
+  "name": "Portuguese",
+  "own": "Português",
+  "title": "Portuguese Translation - Helmi Nasr",
+  "version": "1.4.1",
+  "mb": 0.4,
+  "serif": true
+ },
+ {
+  "code": "so",
+  "key": "somali_yacob",
+  "name": "Somali",
+  "own": "Soomaali",
+  "title": "Somali Translation - Abdullah Hasan Yaqoub",
+  "version": "1.0.28",
+  "mb": 0.4,
+  "serif": true
+ },
+ {
+  "code": "es",
+  "key": "spanish_montada_latin",
+  "name": "Spanish",
+  "own": "Español",
+  "title": "Spanish Translation (Latin American) - issued by Noor International",
+  "version": "1.0.1",
+  "mb": 0.4,
+  "serif": true
+ },
+ {
+  "code": "sw",
+  "key": "swahili_rwwad",
+  "name": "Swahili",
+  "own": "Kiswahili",
+  "title": "Swahili Translation - Rowad Translation Center",
+  "version": "1.0.6",
+  "mb": 0.2,
+  "serif": true
+ },
+ {
+  "code": "sv",
+  "key": "swedish_rwwad",
+  "name": "Swedish",
+  "own": "Svenska",
+  "title": "Swedish Translation - Rowad Translation",
+  "version": "1.0.2",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "ta",
+  "key": "tamil_omar",
+  "name": "Tamil",
+  "own": "தமிழ்",
+  "title": "Tamil Translation - Omar Sharif",
+  "version": "1.0.4",
+  "mb": 0.5
+ },
+ {
+  "code": "te",
+  "key": "telugu_muhammad",
+  "name": "Telugu",
+  "own": "తెలుగు",
+  "title": "Telugu Translation - Abdurrahim ibn Muhammad",
+  "version": "1.0.9",
+  "mb": 0.7
+ },
+ {
+  "code": "tr",
+  "key": "turkish_rwwad",
+  "name": "Turkish",
+  "own": "Türkçe",
+  "title": "Turkish Translation - Rowwad Translation Center",
+  "version": "1.0.4",
+  "mb": 0.3,
+  "serif": true
+ },
+ {
+  "code": "ur",
+  "key": "urdu_junagarhi",
+  "name": "Urdu",
+  "own": "اردو",
+  "title": "Urdu Translation - Muhammad Junagarhi",
+  "version": "1.1.3",
+  "mb": 1.5,
+  "rtl": true
+ },
+ {
+  "code": "uz",
+  "key": "uzbek_rwwad",
+  "name": "Uzbek",
+  "own": "Ўзбекча",
+  "title": "Uzbek Translation - Rowwad Translation Center",
+  "version": "1.0.5",
+  "mb": 0.3
+ },
+ {
+  "code": "vi",
+  "key": "vietnamese_rwwad",
+  "name": "Vietnamese",
+  "own": "Tiếng Việt",
+  "title": "Vietnamese Translation - Rowwad Translation Center",
+  "version": "1.0.10",
+  "mb": 0.4,
+  "serif": true
+ },
+ {
+  "code": "yo",
+  "key": "yoruba_mikail",
+  "name": "Yoruba",
+  "own": "Yorùbá",
+  "title": "Yoruba Translation - Abu Rahimah Mikael",
+  "version": "1.0.11",
+  "mb": 0.4
+ }
+]
